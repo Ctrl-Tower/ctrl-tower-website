@@ -22,6 +22,7 @@ export default function Hero() {
         <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-6">
         Automates compliance for 🚨LOCAL TEST 123🚨
           <br />
+          
           <AnimatePresence mode="wait">
             <motion.span
               key={currentFramework}
