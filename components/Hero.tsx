@@ -5,7 +5,7 @@ import ComplianceDashboard from './ComplianceDashboard';
 
 export default function Hero() {
   return (
-    <section className="relative pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-950 via-purple-900 to-blue-950 overflow-hidden min-h-screen">
+    <section className="relative pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-950 via-blue-800 to-blue-400 overflow-hidden min-h-screen">
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left Content */}
@@ -29,7 +29,7 @@ export default function Hero() {
               </Link>
               <Link 
                 href="#about" 
-                className="bg-gradient-to-r from-purple-500 to-indigo-500 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:from-purple-600 hover:to-indigo-600 transition shadow-lg text-center"
+                className="bg-gradient-to-r from-blue-500 to-cyan-500 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:from-blue-600 hover:to-cyan-600 transition shadow-lg text-center"
               >
                 Our story
               </Link>
@@ -47,7 +47,7 @@ export default function Hero() {
                     <linearGradient id="lighthouseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
                       <stop offset="0%" stopColor="#00CFFF" stopOpacity="0.8" />
                       <stop offset="50%" stopColor="#007FFF" stopOpacity="0.6" />
-                      <stop offset="100%" stopColor="#4A00FF" stopOpacity="0.4" />
+                      <stop offset="100%" stopColor="#0050FF" stopOpacity="0.4" />
                     </linearGradient>
                     <linearGradient id="lightGrad" x1="0%" y1="0%" x2="0%" y2="100%">
                       <stop offset="0%" stopColor="#00CFFF" stopOpacity="1" />
@@ -95,16 +95,50 @@ export default function Hero() {
                     <linearGradient id="headGrad" x1="0%" y1="0%" x2="100%" y2="100%">
                       <stop offset="0%" stopColor="#00CFFF" stopOpacity="0.6" />
                       <stop offset="50%" stopColor="#007FFF" stopOpacity="0.5" />
-                      <stop offset="100%" stopColor="#6A00FF" stopOpacity="0.4" />
+                      <stop offset="100%" stopColor="#0050FF" stopOpacity="0.4" />
                     </linearGradient>
                   </defs>
                   
-                  {/* Head silhouette in profile */}
+                  {/* Human head silhouette in profile - single clean path */}
                   <path 
-                    d="M 80 50 Q 70 60, 70 80 Q 70 100, 75 120 Q 80 140, 85 160 Q 90 180, 95 200 Q 100 220, 110 240 Q 120 250, 130 240 Q 140 220, 145 200 Q 150 180, 155 160 Q 160 140, 165 120 Q 170 100, 170 80 Q 170 60, 160 50 Q 150 40, 130 45 Q 110 50, 100 50 Q 90 50, 80 50 Z" 
+                    d="M 70 40 
+                       Q 65 35, 70 30 
+                       Q 80 25, 90 28 
+                       Q 100 30, 105 40 
+                       Q 110 50, 112 65 
+                       Q 114 80, 115 100 
+                       Q 116 120, 117 140 
+                       Q 118 160, 120 180 
+                       Q 122 200, 125 215 
+                       Q 128 225, 132 228 
+                       Q 136 230, 140 225 
+                       Q 142 220, 142 215 
+                       Q 142 210, 140 205 
+                       Q 138 200, 136 195 
+                       Q 134 190, 132 185 
+                       Q 130 180, 128 175 
+                       Q 126 170, 124 165 
+                       Q 122 160, 120 155 
+                       Q 118 150, 116 145 
+                       Q 114 140, 112 135 
+                       Q 110 130, 108 125 
+                       Q 106 120, 104 115 
+                       Q 102 110, 100 105 
+                       Q 98 100, 96 95 
+                       Q 94 90, 92 85 
+                       Q 90 80, 88 75 
+                       Q 86 70, 84 65 
+                       Q 82 60, 80 55 
+                       Q 78 50, 76 47 
+                       Q 74 44, 72 42 
+                       Q 70 40, 70 40 
+                       Z" 
                     fill="url(#headGrad)" 
                     opacity="0.7"
                   />
+                  
+                  {/* Neck */}
+                  <rect x="130" y="220" width="8" height="20" fill="url(#headGrad)" opacity="0.6" rx="2" />
                   
                   {/* Neural network/circuit pattern inside head (question mark shape) */}
                   <circle cx="130" cy="120" r="20" fill="#00CFFF" opacity="0.4" />
