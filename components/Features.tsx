@@ -3,22 +3,18 @@ export default function Features() {
     {
       title: 'AI-Powered Scanning',
       description: 'Automatically scans system configurations, policy documents, and organizational inputs to identify compliance gaps.',
-      icon: '🔍',
     },
     {
       title: 'Auto-Fix Generation',
       description: 'Generates proposed fixes for misconfigurations with human-in-the-loop approval before implementation.',
-      icon: '🪄',
     },
     {
       title: 'Evidence Collection',
       description: 'Automatically collects logs, screenshots, chat history, and settings as audit-ready evidence.',
-      icon: '📄',
     },
     {
       title: 'Audit-Ready Reports',
       description: 'Compiles comprehensive reports with full audit trails, ready for auditor sign-off.',
-      icon: '📊',
     },
   ];
 
@@ -38,7 +34,6 @@ export default function Features() {
               key={index}
               className="bg-gray-900/80 backdrop-blur-sm p-8 rounded-xl shadow-sm border border-gray-700/50 hover:shadow-xl hover:border-blue-600/50 transition-all group"
             >
-              <div className="text-4xl mb-4">{feature.icon}</div>
               <h3 className="text-2xl font-bold text-white mb-3">
                 {feature.title}
               </h3>
