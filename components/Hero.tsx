@@ -20,7 +20,7 @@ export default function Hero() {
               <span className="block whitespace-nowrap">and more - powered by AI.</span>
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-4">
+            <div className="flex flex-col sm:flex-row gap-4 mb-8">
               <Link 
                 href="/contact" 
                 className="bg-gradient-to-r from-cyan-400 to-blue-500 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:from-cyan-500 hover:to-blue-600 transition shadow-lg text-center"
@@ -33,6 +33,21 @@ export default function Hero() {
               >
                 Our story
               </Link>
+            </div>
+            
+            {/* Logo/Illustration */}
+            <div className="relative w-full max-w-md">
+              <picture>
+                <source srcSet="/tower-logo.webp" type="image/webp" />
+                <source srcSet="/tower-logo.png" type="image/png" />
+                <source srcSet="/tower-logo.jpg" type="image/jpeg" />
+                <img
+                  src="/tower-logo.png"
+                  alt="Control Tower Logo"
+                  className="w-full h-auto"
+                  style={{ objectFit: 'contain' }}
+                />
+              </picture>
             </div>
           </div>
 
