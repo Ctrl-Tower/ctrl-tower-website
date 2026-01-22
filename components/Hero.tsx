@@ -11,8 +11,8 @@ export default function Hero() {
           {/* Left Content */}
           <div className="lg:col-span-6 xl:col-span-5">
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
-              <span className="block">Automate Compliance.</span>
-              <span className="block">Accelerate Growth.</span>
+              <span className="block whitespace-nowrap">Automate Compliance.</span>
+              <span className="block whitespace-nowrap">Accelerate Growth.</span>
             </h1>
             
             <p className="text-xl sm:text-2xl text-white/90 mb-8 max-w-2xl">
