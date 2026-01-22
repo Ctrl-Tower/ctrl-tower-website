@@ -39,103 +39,98 @@ export default function Hero() {
           {/* Right Content - Illustrations and Dashboard */}
           <div className="lg:col-span-6 xl:col-span-7 relative mt-12 lg:mt-0">
             <div className="relative h-[600px] sm:h-[700px] lg:h-[800px]">
-              {/* Lighthouse/Tower Illustration */}
+              {/* Tower/Thermometer Illustration */}
               <div className="absolute left-0 top-10 sm:top-0 w-48 h-64 sm:w-64 sm:h-80 lg:w-80 lg:h-96">
                 <svg viewBox="0 0 200 300" className="w-full h-full">
-                  {/* Lighthouse base gradient */}
                   <defs>
-                    <linearGradient id="lighthouseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                      <stop offset="0%" stopColor="#00CFFF" stopOpacity="0.8" />
-                      <stop offset="50%" stopColor="#007FFF" stopOpacity="0.6" />
-                      <stop offset="100%" stopColor="#0050FF" stopOpacity="0.4" />
+                    <linearGradient id="towerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stopColor="#00CFFF" stopOpacity="0.9" />
+                      <stop offset="50%" stopColor="#007FFF" stopOpacity="0.7" />
+                      <stop offset="100%" stopColor="#0050FF" stopOpacity="0.5" />
                     </linearGradient>
-                    <linearGradient id="lightGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <linearGradient id="capGrad" x1="0%" y1="0%" x2="0%" y2="100%">
                       <stop offset="0%" stopColor="#00CFFF" stopOpacity="1" />
-                      <stop offset="100%" stopColor="#00BFFF" stopOpacity="0.8" />
+                      <stop offset="100%" stopColor="#00BFFF" stopOpacity="0.9" />
                     </linearGradient>
                   </defs>
                   
-                  {/* Light waves from top */}
-                  <path d="M 100 20 Q 120 10, 140 20 T 180 20" stroke="#00CFFF" strokeWidth="2" fill="none" opacity="0.6" />
-                  <path d="M 100 20 Q 110 5, 120 20 T 140 20" stroke="#00CFFF" strokeWidth="1.5" fill="none" opacity="0.4" />
-                  <path d="M 100 20 Q 130 15, 160 20 T 200 20" stroke="#00CFFF" strokeWidth="1" fill="none" opacity="0.3" />
+                  {/* Main tower column with rounded ends */}
+                  <rect x="85" y="50" width="30" height="200" fill="url(#towerGrad)" rx="15" />
                   
-                  {/* Lighthouse top (light housing) */}
-                  <rect x="80" y="20" width="40" height="30" fill="url(#lightGrad)" rx="5" />
-                  <circle cx="100" cy="35" r="8" fill="#00CFFF" opacity="0.9" />
+                  {/* Three horizontal scale markings inside */}
+                  <line x1="90" y1="100" x2="110" y2="100" stroke="#00CFFF" strokeWidth="2" opacity="0.8" />
+                  <line x1="90" y1="150" x2="110" y2="150" stroke="#00CFFF" strokeWidth="2" opacity="0.8" />
+                  <line x1="90" y1="200" x2="110" y2="200" stroke="#00CFFF" strokeWidth="2" opacity="0.8" />
                   
-                  {/* Lighthouse body */}
-                  <rect x="85" y="50" width="30" height="200" fill="url(#lighthouseGrad)" rx="3" />
+                  {/* Squarish cap at top */}
+                  <rect x="80" y="20" width="40" height="30" fill="url(#capGrad)" rx="5" />
+                  <circle cx="100" cy="35" r="6" fill="#00CFFF" opacity="1" />
                   
-                  {/* Circuit board pattern on lighthouse */}
-                  <line x1="95" y1="80" x2="105" y2="80" stroke="#00BFFF" strokeWidth="1.5" opacity="0.6" />
-                  <line x1="95" y1="100" x2="105" y2="100" stroke="#00BFFF" strokeWidth="1.5" opacity="0.6" />
-                  <line x1="95" y1="120" x2="105" y2="120" stroke="#00BFFF" strokeWidth="1.5" opacity="0.6" />
+                  {/* Wavy lines extending from top */}
+                  <path d="M 120 35 Q 130 30, 140 35" stroke="#00CFFF" strokeWidth="2" fill="none" opacity="0.7" />
+                  <path d="M 120 35 Q 135 25, 150 35" stroke="#00CFFF" strokeWidth="1.5" fill="none" opacity="0.5" />
+                  <path d="M 120 35 Q 140 20, 160 35" stroke="#00CFFF" strokeWidth="1" fill="none" opacity="0.4" />
                   
-                  {/* Circular connection point at base */}
-                  <circle cx="100" cy="220" r="15" fill="#007FFF" opacity="0.3" />
-                  <circle cx="100" cy="220" r="10" fill="#00BFFF" opacity="0.5" />
-                  <line x1="85" y1="220" x2="75" y2="210" stroke="#00BFFF" strokeWidth="2" opacity="0.6" />
-                  <line x1="115" y1="220" x2="125" y2="210" stroke="#00BFFF" strokeWidth="2" opacity="0.6" />
+                  {/* Prominent circle at bottom with concentric circles */}
+                  <circle cx="100" cy="240" r="25" stroke="#00CFFF" strokeWidth="2" fill="none" opacity="0.4" />
+                  <circle cx="100" cy="240" r="35" stroke="#00BFFF" strokeWidth="1.5" fill="none" opacity="0.3" />
+                  <circle cx="100" cy="240" r="18" fill="#00CFFF" opacity="0.6" />
                   
-                  {/* Concentric circles at base */}
-                  <circle cx="100" cy="250" r="30" stroke="#00CFFF" strokeWidth="1.5" fill="none" opacity="0.3" />
-                  <circle cx="100" cy="250" r="45" stroke="#00BFFF" strokeWidth="1" fill="none" opacity="0.2" />
-                  
-                  {/* Small dots */}
-                  <circle cx="120" cy="40" r="3" fill="#00CFFF" opacity="0.8" />
-                  <circle cx="130" cy="180" r="3" fill="#007FFF" opacity="0.8" />
+                  {/* Smaller solid circle at base */}
+                  <circle cx="100" cy="250" r="8" fill="#00BFFF" opacity="0.9" />
                 </svg>
               </div>
 
-              {/* AI Head Illustration */}
+              {/* Human Head Illustration */}
               <div className="absolute right-8 sm:right-16 lg:right-24 top-32 sm:top-40 lg:top-20 w-48 h-64 sm:w-64 sm:h-80 lg:w-80 lg:h-96">
                 <svg viewBox="0 0 200 300" className="w-full h-full">
                   <defs>
                     <linearGradient id="headGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                      <stop offset="0%" stopColor="#00CFFF" stopOpacity="0.6" />
-                      <stop offset="50%" stopColor="#007FFF" stopOpacity="0.5" />
-                      <stop offset="100%" stopColor="#0050FF" stopOpacity="0.4" />
+                      <stop offset="0%" stopColor="#00CFFF" stopOpacity="0.7" />
+                      <stop offset="50%" stopColor="#007FFF" stopOpacity="0.6" />
+                      <stop offset="100%" stopColor="#0050FF" stopOpacity="0.5" />
                     </linearGradient>
                   </defs>
                   
-                  {/* Head silhouette in profile */}
-                  <path 
-                    d="M 80 50 Q 70 60, 70 80 Q 70 100, 75 120 Q 80 140, 85 160 Q 90 180, 95 200 Q 100 220, 110 240 Q 120 250, 130 240 Q 140 220, 145 200 Q 150 180, 155 160 Q 160 140, 165 120 Q 170 100, 170 80 Q 170 60, 160 50 Q 150 40, 130 45 Q 110 50, 100 50 Q 90 50, 80 50 Z" 
-                    fill="url(#headGrad)" 
-                    opacity="0.7"
-                  />
+                  {/* Head silhouette in profile - cleaner shape */}
+                  <ellipse cx="100" cy="140" rx="50" ry="70" fill="url(#headGrad)" opacity="0.7" />
                   
-                  {/* Neural network/circuit pattern inside head (question mark shape) */}
-                  <circle cx="130" cy="120" r="20" fill="#00CFFF" opacity="0.4" />
-                  <circle cx="130" cy="120" r="12" fill="#007FFF" opacity="0.6" />
+                  {/* Forehead area */}
+                  <ellipse cx="95" cy="80" rx="35" ry="40" fill="url(#headGrad)" opacity="0.6" />
                   
-                  {/* Lines connecting to dots (forming question mark pattern) */}
-                  <line x1="130" y1="108" x2="125" y2="100" stroke="#00BFFF" strokeWidth="2" opacity="0.6" />
-                  <line x1="125" y1="100" x2="120" y2="90" stroke="#00BFFF" strokeWidth="2" opacity="0.6" />
-                  <line x1="120" y1="90" x2="115" y2="85" stroke="#00BFFF" strokeWidth="2" opacity="0.6" />
+                  {/* Chin area */}
+                  <ellipse cx="105" cy="200" rx="30" ry="35" fill="url(#headGrad)" opacity="0.6" />
                   
-                  <line x1="130" y1="132" x2="135" y2="140" stroke="#00BFFF" strokeWidth="2" opacity="0.6" />
-                  <line x1="135" y1="140" x2="140" y2="150" stroke="#00BFFF" strokeWidth="2" opacity="0.6" />
-                  <line x1="140" y1="150" x2="145" y2="160" stroke="#00BFFF" strokeWidth="2" opacity="0.6" />
+                  {/* Central network circle with outline */}
+                  <circle cx="120" cy="130" r="22" stroke="#00CFFF" strokeWidth="2" fill="none" opacity="0.6" />
+                  <circle cx="120" cy="130" r="15" fill="#007FFF" opacity="0.8" />
                   
-                  {/* Small connection dots */}
-                  <circle cx="115" cy="85" r="3" fill="#00CFFF" opacity="0.8" />
-                  <circle cx="120" cy="90" r="3" fill="#00BFFF" opacity="0.8" />
-                  <circle cx="125" cy="100" r="3" fill="#007FFF" opacity="0.8" />
-                  <circle cx="135" cy="140" r="3" fill="#00BFFF" opacity="0.8" />
-                  <circle cx="140" cy="150" r="3" fill="#00CFFF" opacity="0.8" />
-                  <circle cx="145" cy="160" r="3" fill="#007FFF" opacity="0.8" />
+                  {/* Network dots connected by lines */}
+                  <circle cx="100" cy="100" r="4" fill="#00CFFF" opacity="0.9" />
+                  <circle cx="110" cy="110" r="4" fill="#00BFFF" opacity="0.9" />
+                  <circle cx="105" cy="150" r="4" fill="#00CFFF" opacity="0.9" />
+                  <circle cx="115" cy="160" r="4" fill="#00BFFF" opacity="0.9" />
+                  <circle cx="130" cy="150" r="4" fill="#007FFF" opacity="0.9" />
+                  <circle cx="135" cy="140" r="4" fill="#00CFFF" opacity="0.9" />
                   
-                  {/* Arcs from back of head */}
-                  <path d="M 160 180 Q 180 170, 200 180" stroke="#00CFFF" strokeWidth="2" fill="none" opacity="0.4" />
-                  <path d="M 160 200 Q 185 195, 200 200" stroke="#00BFFF" strokeWidth="1.5" fill="none" opacity="0.3" />
-                  <path d="M 160 220 Q 180 215, 200 220" stroke="#007FFF" strokeWidth="1" fill="none" opacity="0.2" />
+                  {/* Connecting lines from central circle to dots */}
+                  <line x1="120" y1="130" x2="100" y2="100" stroke="#00BFFF" strokeWidth="1.5" opacity="0.6" />
+                  <line x1="120" y1="130" x2="110" y2="110" stroke="#00BFFF" strokeWidth="1.5" opacity="0.6" />
+                  <line x1="120" y1="130" x2="105" y2="150" stroke="#00BFFF" strokeWidth="1.5" opacity="0.6" />
+                  <line x1="120" y1="130" x2="115" y2="160" stroke="#00BFFF" strokeWidth="1.5" opacity="0.6" />
+                  <line x1="120" y1="130" x2="130" y2="150" stroke="#00BFFF" strokeWidth="1.5" opacity="0.6" />
+                  <line x1="120" y1="130" x2="135" y2="140" stroke="#00BFFF" strokeWidth="1.5" opacity="0.6" />
                   
-                  {/* Small dots around head */}
+                  {/* Small dots floating around exterior */}
                   <circle cx="60" cy="100" r="3" fill="#00CFFF" opacity="0.8" />
-                  <circle cx="70" cy="80" r="3" fill="#007FFF" opacity="0.8" />
-                  <circle cx="75" cy="200" r="3" fill="#00BFFF" opacity="0.8" />
+                  <circle cx="70" cy="85" r="3" fill="#007FFF" opacity="0.8" />
+                  <circle cx="65" cy="180" r="3" fill="#00BFFF" opacity="0.8" />
+                  <circle cx="150" cy="110" r="3" fill="#00CFFF" opacity="0.8" />
+                  <circle cx="155" cy="170" r="3" fill="#007FFF" opacity="0.8" />
+                  
+                  {/* Subtle curved lines below head */}
+                  <path d="M 80 220 Q 90 215, 100 220" stroke="#00CFFF" strokeWidth="1.5" fill="none" opacity="0.4" />
+                  <path d="M 85 230 Q 95 225, 105 230" stroke="#00BFFF" strokeWidth="1" fill="none" opacity="0.3" />
                 </svg>
               </div>
 
