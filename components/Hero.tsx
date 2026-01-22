@@ -38,7 +38,7 @@ export default function Hero() {
           {/* Right Content - Dashboard only */}
           <div className="lg:col-span-6 xl:col-span-7 relative mt-8 lg:mt-0">
             <div className="flex justify-end">
-              <div className="w-full sm:w-80 lg:w-80">
+              <div className="w-full sm:w-80 lg:w-80 scale-150 origin-top-right">
                 <ComplianceDashboard />
               </div>
             </div>
