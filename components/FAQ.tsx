@@ -33,7 +33,7 @@ export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <section id="faq" className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-gray-900 to-gray-800/50">
+    <section id="faq" className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-blue-950 via-purple-900 to-blue-950">
       <div className="max-w-4xl mx-auto">
         <h2 className="text-4xl sm:text-5xl font-bold text-center text-white mb-12">
           Frequently asked questions

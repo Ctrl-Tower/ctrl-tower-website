@@ -7,29 +7,45 @@ export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 w-full bg-gray-900/80 backdrop-blur-md z-50">
+    <nav className="fixed top-0 w-full bg-transparent z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
-          <div className="flex items-center">
-            <a href="/" className="text-2xl font-bold text-white">
-              Ctrl Tower
+        <div className="flex justify-between items-center h-20">
+          <div className="flex items-center gap-3">
+            {/* Logo with circular design */}
+            <div className="relative w-10 h-10 rounded-full bg-gradient-to-b from-sky-300 to-sky-500 flex items-end justify-center overflow-hidden">
+              {/* Sky background */}
+              <div className="absolute inset-0 bg-gradient-to-b from-sky-200 to-sky-400"></div>
+              {/* Clouds */}
+              <div className="absolute top-1 left-2 w-3 h-2 bg-white/80 rounded-full"></div>
+              <div className="absolute top-1 right-2 w-2 h-2 bg-white/80 rounded-full"></div>
+              {/* Green hills */}
+              <div className="absolute bottom-0 left-0 right-0 h-4 bg-gradient-to-b from-green-500 to-green-600 rounded-t-full"></div>
+            </div>
+            <a href="/" className="text-xl font-semibold text-white">
+              Control Tower
             </a>
           </div>
           
           <div className="hidden md:flex items-center space-x-8">
-            <a href="#solutions" className="text-gray-300 hover:text-white transition">
+            <a href="#features" className="text-white hover:text-blue-300 transition">
+              Features
+            </a>
+            <a href="#solutions" className="text-white hover:text-blue-300 transition">
               Solutions
             </a>
-            <a href="#faq" className="text-gray-300 hover:text-white transition">
-              FAQ
+            <a href="#pricing" className="text-white hover:text-blue-300 transition">
+              Pricing
             </a>
-            <Link href="/contact" className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 py-2 rounded-lg font-medium hover:from-blue-700 hover:to-indigo-700 transition shadow-md shadow-blue-500/25">
-              Book a demo
+            <a href="#about" className="text-white hover:text-blue-300 transition">
+              About Us
+            </a>
+            <Link href="/contact" className="bg-gradient-to-r from-cyan-400 to-blue-500 text-white px-6 py-2.5 rounded-lg font-medium hover:from-cyan-500 hover:to-blue-600 transition shadow-lg">
+              Take a platform tour
             </Link>
           </div>
 
           <button
-            className="md:hidden text-gray-300"
+            className="md:hidden text-white"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
           >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -40,12 +56,14 @@ export default function Navbar() {
       </div>
 
       {isMenuOpen && (
-        <div className="md:hidden bg-gray-900 border-t border-gray-800">
+        <div className="md:hidden bg-gray-900/95 backdrop-blur-md border-t border-gray-800">
           <div className="px-4 py-4 space-y-4">
-            <a href="#solutions" className="block text-gray-300">Solutions</a>
-            <a href="#faq" className="block text-gray-300">FAQ</a>
-            <Link href="/contact" className="block w-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 py-2 rounded-lg font-medium hover:from-blue-700 hover:to-indigo-700 transition text-center">
-              Book a demo
+            <a href="#features" className="block text-white">Features</a>
+            <a href="#solutions" className="block text-white">Solutions</a>
+            <a href="#pricing" className="block text-white">Pricing</a>
+            <a href="#about" className="block text-white">About Us</a>
+            <Link href="/contact" className="block w-full bg-gradient-to-r from-cyan-400 to-blue-500 text-white px-6 py-2.5 rounded-lg font-medium hover:from-cyan-500 hover:to-blue-600 transition text-center">
+              Take a platform tour
             </Link>
           </div>
         </div>
