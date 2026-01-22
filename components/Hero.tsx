@@ -16,7 +16,8 @@ export default function Hero() {
             </h1>
             
             <p className="text-xl sm:text-2xl text-white/90 mb-8 max-w-2xl">
-              Control Tower simplifies SOC 2, GDPR, ISO 27001, and more - powered by AI.
+              <span className="block">Control Tower simplifies SOC 2, GDPR, ISO 27001,</span>
+              <span className="block">and more - powered by AI.</span>
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4">

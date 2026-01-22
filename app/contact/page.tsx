@@ -17,7 +17,7 @@ export default function Contact() {
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-6">
               Get in touch
             </h1>
-            <p className="text-xl sm:text-2xl text-gray-300 max-w-3xl mx-auto">
+            <p className="text-xl sm:text-2xl text-white max-w-3xl mx-auto">
               Talk to our team about how Ctrl Tower can help your business<br />
               stay compliant, secure, and audit-ready.
             </p>
@@ -34,7 +34,7 @@ export default function Contact() {
             />
 
             <div className="mt-12 text-center">
-              <p className="text-gray-400 mb-4">
+              <p className="text-white mb-4">
                 Or contact us directly at{' '}
                 <a href="mailto:contact@ctrltower.org" className="text-blue-400 hover:underline font-medium">
                   contact@ctrltower.org

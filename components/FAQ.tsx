@@ -64,7 +64,7 @@ export default function FAQ() {
                 </svg>
               </button>
               {openIndex === index && (
-                <div className="px-6 py-4 bg-gradient-to-br from-blue-950/20 to-gray-900 text-gray-400">
+                <div className="px-6 py-4 bg-gradient-to-br from-blue-950/20 to-gray-900 text-white">
                   {faq.answer}
                 </div>
               )}

@@ -13,9 +13,9 @@ export default function TermsOfService() {
       <ParticleBackground />
       <Navbar />
       <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-gray-900 via-blue-950/20 to-gray-900">
-        <div className="max-w-4xl mx-auto relative z-10 text-gray-200">
+        <div className="max-w-4xl mx-auto relative z-10 text-white">
           <h1 className="text-4xl sm:text-5xl font-bold text-white mb-8">Terms of Service</h1>
-          <p className="mb-4 text-gray-400">Effective date: December 2, 2025</p>
+          <p className="mb-4 text-white">Effective date: December 2, 2025</p>
           <p className="mb-8">Welcome to Ctrl Tower. These Terms of Service ("Terms") govern your access to and use of Ctrl Tower’s website, platform, and related services (collectively, the "Service"), operated by Ctrl Tower ("Ctrl Tower", "we", "our", or "us"). By accessing or using the Service, you agree to be bound by these Terms. If you do not agree, you must not use the Service.</p>
 
           <ol className="space-y-6 list-decimal list-inside text-lg pl-6" style={{ counterReset: 'section' }}>

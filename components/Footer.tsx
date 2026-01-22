@@ -8,27 +8,27 @@ export default function Footer() {
           </div>
           <div>
             <h4 className="font-semibold mb-4">Company</h4>
-            <ul className="space-y-2 text-gray-400">
-              <li><a href="/#solutions" className="hover:text-white transition">Solutions</a></li>
-              <li><a href="/#pricing" className="hover:text-white transition">Pricing</a></li>
-              <li><a href="/#faq" className="hover:text-white transition">FAQ</a></li>
+            <ul className="space-y-2 text-white">
+              <li><a href="/#solutions" className="hover:text-blue-300 transition">Solutions</a></li>
+              <li><a href="/#pricing" className="hover:text-blue-300 transition">Pricing</a></li>
+              <li><a href="/#faq" className="hover:text-blue-300 transition">FAQ</a></li>
             </ul>
           </div>
           <div>
             <h4 className="font-semibold mb-4">Legal</h4>
-            <ul className="space-y-2 text-gray-400">
-              <li><a href="/terms-of-service" className="hover:text-white transition">Terms of service</a></li>
-              <li><a href="/privacy-policy" className="hover:text-white transition">Privacy Policy</a></li>
+            <ul className="space-y-2 text-white">
+              <li><a href="/terms-of-service" className="hover:text-blue-300 transition">Terms of service</a></li>
+              <li><a href="/privacy-policy" className="hover:text-blue-300 transition">Privacy Policy</a></li>
             </ul>
           </div>
           <div>
             <h4 className="font-semibold mb-4">Contact</h4>
-            <ul className="space-y-2 text-gray-400">
-              <li><a href="/contact" className="hover:text-white transition">Book a demo</a></li>
+            <ul className="space-y-2 text-white">
+              <li><a href="/contact" className="hover:text-blue-300 transition">Book a demo</a></li>
             </ul>
           </div>
         </div>
-        <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row items-center justify-between text-gray-400 gap-4">
+        <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row items-center justify-between text-white gap-4">
           <div className="text-sm">© 2025 Ctrl Tower</div>
           <div className="flex items-center gap-6">
             <a href="https://www.linkedin.com/company/ctrl-tower" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="hover:text-blue-400 transition">

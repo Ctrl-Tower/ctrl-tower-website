@@ -27,7 +27,7 @@ export default function Stats() {
               <div className="text-5xl sm:text-6xl font-bold bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent mb-2">
                 {stat.number}
               </div>
-              <div className="text-lg text-gray-400">
+              <div className="text-lg text-white">
                 {stat.label}
               </div>
             </div>

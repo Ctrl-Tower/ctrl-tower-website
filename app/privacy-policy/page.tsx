@@ -13,9 +13,9 @@ export default function PrivacyPolicy() {
       <ParticleBackground />
       <Navbar />
       <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-gray-900 via-blue-950/20 to-gray-900">
-        <div className="max-w-4xl mx-auto relative z-10 text-gray-200">
+        <div className="max-w-4xl mx-auto relative z-10 text-white">
           <h1 className="text-4xl sm:text-5xl font-bold text-white mb-8">Privacy Policy</h1>
-          <p className="mb-4 text-gray-400">Effective date: December 2, 2025</p>
+          <p className="mb-4 text-white">Effective date: December 2, 2025</p>
           <p className="mb-8">This Privacy Policy describes our policies and procedures regarding the collection, use, and disclosure of your information when you use the Ctrl Tower website, applications, and related services (collectively, the "Service"), and tells you about your privacy rights and how the law protects you. By accessing or using the Service, you agree to the collection and use of information in accordance with this Privacy Policy.</p>
 
           <ol className="space-y-6 list-decimal list-inside text-lg pl-6" style={{ counterReset: 'section' }}>
