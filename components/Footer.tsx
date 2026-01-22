@@ -9,9 +9,9 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold mb-4">Company</h4>
             <ul className="space-y-2 text-gray-400">
-              <li><a href="#solutions" className="hover:text-white transition">Solutions</a></li>
-              <li><a href="#" className="hover:text-white transition">Pricing</a></li>
-              <li><a href="#faq" className="hover:text-white transition">FAQ</a></li>
+              <li><a href="/#solutions" className="hover:text-white transition">Solutions</a></li>
+              <li><a href="/#pricing" className="hover:text-white transition">Pricing</a></li>
+              <li><a href="/#faq" className="hover:text-white transition">FAQ</a></li>
             </ul>
           </div>
           <div>
