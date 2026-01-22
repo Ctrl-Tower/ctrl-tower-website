@@ -21,3 +21,20 @@ body {
   }
 }
 
+/* Hide Cal.com branding and logo */
+[data-cal-namespace] a[href*="cal.com"],
+[data-cal-namespace] img[alt*="Cal.com"],
+[data-cal-namespace] img[alt*="cal.com"],
+[class*="cal-branding"],
+[class*="cal-logo"],
+[id*="cal-branding"],
+[id*="cal-logo"],
+iframe[src*="cal.com"] + div a[href*="cal.com"],
+iframe[src*="cal.com"] + div img[alt*="Cal.com"],
+iframe[src*="cal.com"] + div img[alt*="cal.com"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  height: 0 !important;
+  width: 0 !important;
+}
