@@ -5,7 +5,7 @@ import ComplianceDashboard from './ComplianceDashboard';
 
 export default function Hero() {
   return (
-    <section className="relative pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-950 via-purple-900 to-blue-950 overflow-hidden min-h-screen">
+    <section className="relative pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-950 via-blue-800 to-blue-400 overflow-hidden min-h-screen">
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left Content */}
@@ -29,7 +29,7 @@ export default function Hero() {
               </Link>
               <Link 
                 href="#about" 
-                className="bg-gradient-to-r from-purple-500 to-indigo-500 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:from-purple-600 hover:to-indigo-600 transition shadow-lg text-center"
+                className="bg-gradient-to-r from-blue-500 to-cyan-500 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:from-blue-600 hover:to-cyan-600 transition shadow-lg text-center"
               >
                 Our story
               </Link>
@@ -47,7 +47,7 @@ export default function Hero() {
                     <linearGradient id="lighthouseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
                       <stop offset="0%" stopColor="#00CFFF" stopOpacity="0.8" />
                       <stop offset="50%" stopColor="#007FFF" stopOpacity="0.6" />
-                      <stop offset="100%" stopColor="#4A00FF" stopOpacity="0.4" />
+                      <stop offset="100%" stopColor="#0050FF" stopOpacity="0.4" />
                     </linearGradient>
                     <linearGradient id="lightGrad" x1="0%" y1="0%" x2="0%" y2="100%">
                       <stop offset="0%" stopColor="#00CFFF" stopOpacity="1" />
@@ -95,7 +95,7 @@ export default function Hero() {
                     <linearGradient id="headGrad" x1="0%" y1="0%" x2="100%" y2="100%">
                       <stop offset="0%" stopColor="#00CFFF" stopOpacity="0.6" />
                       <stop offset="50%" stopColor="#007FFF" stopOpacity="0.5" />
-                      <stop offset="100%" stopColor="#6A00FF" stopOpacity="0.4" />
+                      <stop offset="100%" stopColor="#0050FF" stopOpacity="0.4" />
                     </linearGradient>
                   </defs>
                   
