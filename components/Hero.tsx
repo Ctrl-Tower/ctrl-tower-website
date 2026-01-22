@@ -20,9 +20,9 @@ export default function Hero() {
     <section className="relative pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-gray-900 via-blue-950/20 to-gray-900 overflow-hidden">
       <div className="max-w-7xl mx-auto text-center relative z-10">
         <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-6">
-        Automates compliance for 🚨LOCAL TEST 123🚨
+          Automate compliance for
           <br />
-          
+
           <AnimatePresence mode="wait">
             <motion.span
               key={currentFramework}
