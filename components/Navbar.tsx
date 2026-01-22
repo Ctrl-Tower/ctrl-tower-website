@@ -30,7 +30,7 @@ export default function Navbar() {
             <a href="#features" className="text-white hover:text-blue-300 transition">
               Features
             </a>
-            <a href="#features" className="text-white hover:text-blue-300 transition">
+            <a href="#solutions" className="text-white hover:text-blue-300 transition">
               Solutions
             </a>
             <a href="#pricing" className="text-white hover:text-blue-300 transition">
@@ -59,7 +59,7 @@ export default function Navbar() {
         <div className="md:hidden bg-gray-900/95 backdrop-blur-md border-t border-gray-800">
           <div className="px-4 py-4 space-y-4">
             <a href="#features" className="block text-white">Features</a>
-            <a href="#features" className="block text-white">Solutions</a>
+            <a href="#solutions" className="block text-white">Solutions</a>
             <a href="#pricing" className="block text-white">Pricing</a>
             <a href="#about" className="block text-white">About Us</a>
             <Link href="/contact" className="block w-full bg-gradient-to-r from-cyan-400 to-blue-500 text-white px-6 py-2.5 rounded-lg font-medium hover:from-cyan-500 hover:to-blue-600 transition text-center">

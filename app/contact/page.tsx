@@ -3,12 +3,15 @@
 import Cal from '@calcom/embed-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import ParticleBackground from '@/components/ParticleBackground';
+
 
 export default function Contact() {
   return (
     <main className="min-h-screen relative">
+      <ParticleBackground />
       <Navbar />
-      <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-blue-950 via-blue-800 to-blue-400">
+      <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-gray-900 via-blue-950/20 to-gray-900">
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="text-center mb-16">
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-6">
@@ -20,35 +23,15 @@ export default function Contact() {
             </p>
           </div>
 
-          <div className="max-w-6xl mx-auto relative">
+          <div className="max-w-6xl mx-auto ">
             <Cal 
               calLink="alecswang/30min" 
               config={{ 
                 theme: "dark",
-                layout: "month_view",
-                hideEventTypeDetails: false
+                layout: "month_view"
               }}
               style={{ width: '100%', height: '700px' }}
             />
-            <style jsx global>{`
-              /* Hide Cal.com logo and branding */
-              iframe[src*="cal.com"] ~ *,
-              [data-cal-namespace] a[href*="cal.com"],
-              [data-cal-namespace] img[alt*="Cal.com"],
-              [data-cal-namespace] img[alt*="cal.com"],
-              [data-cal-namespace] svg[aria-label*="Cal.com"],
-              [data-cal-namespace] svg[aria-label*="cal.com"],
-              [class*="cal-branding"],
-              [class*="cal-logo"],
-              [id*="cal-branding"],
-              [id*="cal-logo"] {
-                display: none !important;
-                visibility: hidden !important;
-                opacity: 0 !important;
-                height: 0 !important;
-                width: 0 !important;
-              }
-            `}</style>
 
             <div className="mt-12 text-center">
               <p className="text-gray-400 mb-4">
