@@ -21,12 +21,8 @@ export default function Hero() {
               <span className="hidden sm:block whitespace-nowrap">Accelerate Growth.</span>
             </h1>
             
-            <p className="text-base sm:text-xl md:text-2xl text-white/90 mb-8 max-w-2xl">
-              {/* Mobile: optimized line breaks, Desktop: original format */}
-              <span className="block sm:hidden">Control Tower simplifies SOC 2, GDPR, ISO 27001, and more</span>
-              <span className="block sm:hidden">- powered by AI.</span>
-              <span className="hidden sm:block">Control Tower simplifies SOC 2, GDPR, ISO 27001,</span>
-              <span className="hidden sm:block">and more - powered by AI.</span>
+            <p className="text-base sm:text-xl md:text-2xl text-white/90 mb-8 max-w-2xl leading-relaxed">
+              Control Tower simplifies SOC 2, GDPR, ISO 27001, and more - powered by AI.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
