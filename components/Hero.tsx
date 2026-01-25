@@ -71,11 +71,11 @@ export default function Hero() {
           </div>
 
           {/* Right Content - Dashboard only */}
-          <div className="lg:col-span-6 xl:col-span-7 2xl:col-span-7 relative mt-8 lg:mt-0">
+          <div className="lg:col-span-6 xl:col-span-7 2xl:col-span-7 relative mt-8 lg:mt-16 xl:mt-20">
             {/* iPhone: centered, Desktop: right-aligned with responsive scaling */}
             <div className="flex justify-center md:justify-end lg:justify-end">
               {/* Desktop: scales down progressively, then hides when too compressed */}
-              <div className="w-full max-w-xs sm:max-w-sm md:max-w-md lg:w-64 xl:w-72 2xl:w-80 scale-100 sm:scale-90 md:scale-100 lg:scale-90 xl:scale-110 2xl:scale-150 origin-center md:origin-top-right hidden lg:block">
+              <div className="w-full max-w-xs sm:max-w-sm md:max-w-md lg:w-80 xl:w-80 2xl:w-80 scale-100 sm:scale-90 md:scale-100 lg:scale-150 xl:scale-150 2xl:scale-150 origin-center md:origin-top-right hidden lg:block">
                 <ComplianceDashboard />
               </div>
             </div>

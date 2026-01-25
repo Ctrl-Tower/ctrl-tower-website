@@ -22,13 +22,22 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-12 md:h-20">
           {/* Logo and text */}
           <div className="flex items-center gap-3">
-            {/* Logo - always visible on iPhone and desktop */}
-            <div className="relative w-10 h-10 rounded-full bg-gradient-to-b from-sky-300 to-sky-500 flex items-end justify-center overflow-hidden flex-shrink-0 aspect-square">
-              <div className="absolute inset-0 bg-gradient-to-b from-sky-200 to-sky-400"></div>
-              <div className="absolute top-1 left-2 w-3 h-2 bg-white/80 rounded-full"></div>
-              <div className="absolute top-1 right-2 w-2 h-2 bg-white/80 rounded-full"></div>
-              <div className="absolute bottom-0 left-0 right-0 h-4 bg-gradient-to-b from-green-500 to-green-600 rounded-t-full"></div>
-            </div>
+            {/* Logo - always visible on iPhone and desktop, clickable on iPhone to scroll to top */}
+            <a 
+              href="#"
+              onClick={(e) => {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+              className="md:pointer-events-auto cursor-pointer"
+            >
+              <div className="relative w-10 h-10 rounded-full bg-gradient-to-b from-sky-300 to-sky-500 flex items-end justify-center overflow-hidden flex-shrink-0 aspect-square">
+                <div className="absolute inset-0 bg-gradient-to-b from-sky-200 to-sky-400"></div>
+                <div className="absolute top-1 left-2 w-3 h-2 bg-white/80 rounded-full"></div>
+                <div className="absolute top-1 right-2 w-2 h-2 bg-white/80 rounded-full"></div>
+                <div className="absolute bottom-0 left-0 right-0 h-4 bg-gradient-to-b from-green-500 to-green-600 rounded-t-full"></div>
+              </div>
+            </a>
             {/* Text - hidden on iPhone when scrolled, always visible on desktop */}
             <a href="/" className={`text-xl font-semibold text-white transition-opacity duration-300 ${
               isScrolled ? 'opacity-0 md:opacity-100' : 'opacity-100'
