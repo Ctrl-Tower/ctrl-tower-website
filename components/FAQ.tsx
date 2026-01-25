@@ -43,7 +43,7 @@ export default function FAQ() {
           {faqs.map((faq, index) => (
             <div
               key={index}
-              className="bg-gray-900/80 backdrop-blur-sm border border-gray-700/50 rounded-lg overflow-hidden hover:shadow-lg transition"
+              className="bg-gray-900/80 backdrop-blur-sm rounded-lg overflow-hidden hover:shadow-lg transition"
             >
               <button
                 className="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-blue-950/20 transition"

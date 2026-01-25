@@ -23,7 +23,7 @@ export default function Stats() {
         
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {stats.map((stat, index) => (
-            <div key={index} className="text-center p-8 rounded-2xl bg-gray-800/60 backdrop-blur-sm border border-gray-700/50 hover:shadow-lg transition">
+            <div key={index} className="text-center p-8 rounded-2xl bg-gray-800/60 backdrop-blur-sm hover:shadow-lg transition">
               <div className="text-5xl sm:text-6xl font-bold bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent mb-2">
                 {stat.number}
               </div>

@@ -1,6 +1,6 @@
 export default function Footer() {
   return (
-    <footer className="relative bg-gradient-to-b from-blue-950 via-blue-900 to-blue-950 backdrop-blur-sm text-white py-12 px-4 sm:px-6 lg:px-8">
+    <footer className="relative bg-gradient-to-b from-blue-950 via-blue-800 to-blue-400 backdrop-blur-sm text-white py-12 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           <div>
@@ -28,7 +28,7 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row items-center justify-between text-white gap-4">
+        <div className="pt-8 flex flex-col md:flex-row items-center justify-between text-white gap-4">
           <div className="text-sm">© 2025 Ctrl Tower</div>
           <div className="flex items-center gap-6">
             <a href="https://www.linkedin.com/company/ctrl-tower" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="hover:text-blue-400 transition">

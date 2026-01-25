@@ -5,7 +5,7 @@ export default function Pricing() {
         <h2 className="text-4xl sm:text-5xl font-bold text-center text-white mb-4">
           Pricing
         </h2>
-        <p className="text-xl text-center text-gray-300 mb-16 max-w-3xl mx-auto">
+        <p className="text-xl text-center text-white mb-16 max-w-3xl mx-auto">
           Choose the plan that fits your compliance needs
         </p>
 
@@ -13,10 +13,10 @@ export default function Pricing() {
           {/* Pricing cards will go here */}
           <div className="bg-gray-900/80 backdrop-blur-sm p-8 rounded-xl shadow-sm border border-gray-700/50">
             <h3 className="text-2xl font-bold text-white mb-4">Starter</h3>
-            <p className="text-gray-400 mb-6">Perfect for small teams getting started with compliance</p>
+            <p className="text-white mb-6">Perfect for small teams getting started with compliance</p>
             <div className="text-4xl font-bold text-white mb-8">
               <span className="text-2xl">$</span>99
-              <span className="text-lg text-gray-400">/month</span>
+              <span className="text-lg text-white/70">/month</span>
             </div>
             <ul className="space-y-3 text-gray-300 mb-8">
               <li>✓ Basic compliance scanning</li>
@@ -28,15 +28,15 @@ export default function Pricing() {
             </button>
           </div>
 
-          <div className="bg-gradient-to-br from-blue-600/20 to-cyan-500/20 backdrop-blur-sm p-8 rounded-xl shadow-lg border-2 border-cyan-400/50 relative">
+          <div className="bg-gradient-to-br from-blue-600/20 to-cyan-500/20 backdrop-blur-sm p-8 rounded-xl shadow-lg relative">
             <div className="absolute top-0 right-0 bg-gradient-to-r from-cyan-400 to-blue-500 text-white px-4 py-1 rounded-bl-lg text-sm font-semibold">
               Popular
             </div>
             <h3 className="text-2xl font-bold text-white mb-4">Professional</h3>
-            <p className="text-gray-300 mb-6">For growing businesses with multiple compliance requirements</p>
+            <p className="text-white mb-6">For growing businesses with multiple compliance requirements</p>
             <div className="text-4xl font-bold text-white mb-8">
               <span className="text-2xl">$</span>299
-              <span className="text-lg text-gray-400">/month</span>
+              <span className="text-lg text-white/70">/month</span>
             </div>
             <ul className="space-y-3 text-gray-300 mb-8">
               <li>✓ Advanced compliance scanning</li>
@@ -49,9 +49,9 @@ export default function Pricing() {
             </button>
           </div>
 
-          <div className="bg-gray-900/80 backdrop-blur-sm p-8 rounded-xl shadow-sm border border-gray-700/50">
+          <div className="bg-gray-900/80 backdrop-blur-sm p-8 rounded-xl shadow-sm">
             <h3 className="text-2xl font-bold text-white mb-4">Enterprise</h3>
-            <p className="text-gray-400 mb-6">For large organizations with complex compliance needs</p>
+            <p className="text-white mb-6">For large organizations with complex compliance needs</p>
             <div className="text-4xl font-bold text-white mb-8">
               <span className="text-2xl">Custom</span>
             </div>
