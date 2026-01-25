@@ -27,22 +27,18 @@ export default function ComplianceDashboard() {
         
         {/* Control Mapping section - using screenshot */}
         <div className="pt-6">
-          <div className="relative w-full h-40 overflow-hidden rounded-lg">
-            <div className="relative" style={{ 
-              height: '160%',
-              marginTop: '-60%'
-            }}>
+          <div className="flex justify-center items-center">
+            <div className="relative w-3/4 max-w-xs">
               <Image
-                src="/compliance-dashboard.png"
+                src="/control-mapping.png"
                 alt="Control Mapping"
-                width={600}
-                height={400}
+                width={400}
+                height={200}
                 className="w-full h-auto"
                 quality={100}
                 unoptimized
                 style={{ 
-                  objectFit: 'cover',
-                  objectPosition: 'center bottom',
+                  objectFit: 'contain',
                   imageRendering: 'crisp-edges'
                 } as React.CSSProperties}
               />

@@ -6,12 +6,12 @@ import ComplianceDashboard from './ComplianceDashboard';
 
 export default function Hero() {
   return (
-    <section className="relative pt-16 md:pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-950 via-blue-800 to-blue-400 overflow-x-hidden min-h-screen">
+    <section className="relative pt-16 md:pt-20 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-950 via-blue-800 to-blue-400 overflow-x-hidden min-h-screen">
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Content */}
           <div className="lg:col-span-6 xl:col-span-5 2xl:col-span-5">
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-4 md:mb-3 leading-tight">
               {/* Mobile: 4 lines, Desktop: 2 lines */}
               <span className="block sm:hidden">Automate</span>
               <span className="block sm:hidden">Compliance.</span>
@@ -32,7 +32,7 @@ export default function Hero() {
               </span>
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-4 mb-8">
+            <div className="flex flex-col sm:flex-row gap-4 mb-4 md:mb-3">
               <Link 
                 href="/contact" 
                 className="bg-gradient-to-r from-cyan-400 to-blue-500 text-white px-6 py-3 sm:px-8 sm:py-4 rounded-lg text-base sm:text-lg font-semibold hover:from-cyan-500 hover:to-blue-600 transition shadow-lg text-center"
