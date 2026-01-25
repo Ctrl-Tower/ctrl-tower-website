@@ -17,9 +17,14 @@ export default function Contact() {
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-6">
               Get in touch
             </h1>
-            <p className="text-xl sm:text-2xl text-white max-w-3xl mx-auto">
-              Talk to our team about how Control Tower can help your business<br />
-              stay compliant, secure, and audit-ready.
+            <p className="text-xl sm:text-2xl text-white max-w-3xl mx-auto leading-relaxed">
+              {/* iPhone: continuous text */}
+              <span className="block sm:hidden">Talk to our team about how Control Tower can help your business stay compliant, secure, and audit-ready.</span>
+              {/* Desktop: original format with line break */}
+              <span className="hidden sm:block">
+                Talk to our team about how Control Tower can help your business<br />
+                stay compliant, secure, and audit-ready.
+              </span>
             </p>
           </div>
 

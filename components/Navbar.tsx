@@ -20,17 +20,19 @@ export default function Navbar() {
     <nav className="fixed top-0 left-0 right-0 w-full bg-transparent z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-12 md:h-20">
-          {/* Logo - hidden on mobile when scrolled, always visible on desktop */}
-          <div className={`flex items-center gap-3 transition-opacity duration-300 md:opacity-100 ${
-            isScrolled ? 'opacity-0 md:opacity-100' : 'opacity-100'
-          }`}>
+          {/* Logo and text */}
+          <div className="flex items-center gap-3">
+            {/* Logo - always visible on iPhone and desktop */}
             <div className="relative w-10 h-10 rounded-full bg-gradient-to-b from-sky-300 to-sky-500 flex items-end justify-center overflow-hidden flex-shrink-0 aspect-square">
               <div className="absolute inset-0 bg-gradient-to-b from-sky-200 to-sky-400"></div>
               <div className="absolute top-1 left-2 w-3 h-2 bg-white/80 rounded-full"></div>
               <div className="absolute top-1 right-2 w-2 h-2 bg-white/80 rounded-full"></div>
               <div className="absolute bottom-0 left-0 right-0 h-4 bg-gradient-to-b from-green-500 to-green-600 rounded-t-full"></div>
             </div>
-            <a href="/" className="text-xl font-semibold text-white">
+            {/* Text - hidden on iPhone when scrolled, always visible on desktop */}
+            <a href="/" className={`text-xl font-semibold text-white transition-opacity duration-300 ${
+              isScrolled ? 'opacity-0 md:opacity-100' : 'opacity-100'
+            }`}>
               Control Tower
             </a>
           </div>
