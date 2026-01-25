@@ -74,7 +74,7 @@ export default function Hero() {
           <div className="lg:col-span-6 xl:col-span-7 relative mt-8 lg:mt-0">
             {/* iPhone: centered, Desktop: right-aligned */}
             <div className="flex justify-center md:justify-end lg:justify-end">
-              <div className="w-full max-w-xs sm:max-w-sm md:max-w-md lg:w-80 scale-75 sm:scale-90 md:scale-100 lg:scale-150 origin-center md:origin-top-right">
+              <div className="w-full max-w-xs sm:max-w-sm md:max-w-md lg:w-80 scale-100 sm:scale-90 md:scale-100 lg:scale-150 origin-center md:origin-top-right">
                 <ComplianceDashboard />
               </div>
             </div>
