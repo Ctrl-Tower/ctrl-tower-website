@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import ComplianceDashboard from './ComplianceDashboard';
 
 export default function Hero() {
@@ -25,7 +26,7 @@ export default function Hero() {
               <span className="block">and more - powered by AI.</span>
             </p>
             
-            <div className="flex flex-col sm:flex-row gap-4">
+            <div className="flex flex-col sm:flex-row gap-4 mb-8">
               <Link 
                 href="/contact" 
                 className="bg-gradient-to-r from-cyan-400 to-blue-500 text-white px-6 py-3 sm:px-8 sm:py-4 rounded-lg text-base sm:text-lg font-semibold hover:from-cyan-500 hover:to-blue-600 transition shadow-lg text-center"
@@ -38,6 +39,23 @@ export default function Hero() {
               >
                 Our story
               </Link>
+            </div>
+            
+            {/* Logo with gradient background overlay */}
+            <div className="relative w-full max-w-sm mb-8">
+              <div className="relative bg-gradient-to-br from-blue-950 via-blue-800 to-blue-400 rounded-lg p-4 overflow-hidden">
+                <Image
+                  src="/ctrl-tower-logo.png"
+                  alt="Ctrl Tower Logo"
+                  width={300}
+                  height={150}
+                  className="w-full h-auto"
+                  style={{ 
+                    objectFit: 'contain',
+                    mixBlendMode: 'screen'
+                  }}
+                />
+              </div>
             </div>
           </div>
 
