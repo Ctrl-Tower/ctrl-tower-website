@@ -6,8 +6,8 @@ import ComplianceDashboard from './ComplianceDashboard';
 
 export default function Hero() {
   return (
-    <section className="relative pt-16 md:pt-20 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-950 via-blue-800 to-blue-400 overflow-x-hidden min-h-screen">
-      <div className="max-w-7xl mx-auto relative z-10">
+    <section className="relative pt-16 md:pt-20 pb-20 bg-gradient-to-br from-blue-950 via-blue-800 to-blue-400 overflow-x-hidden min-h-screen">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Content */}
           <div className="lg:col-span-6 xl:col-span-5 2xl:col-span-5">

@@ -21,7 +21,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-12 md:h-20">
           {/* Logo and text */}
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3" style={{ marginLeft: 0 }}>
             {/* Logo - always visible on iPhone and desktop, clickable on iPhone to scroll to top */}
             <a 
               href="#"
