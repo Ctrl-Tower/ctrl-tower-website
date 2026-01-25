@@ -18,7 +18,7 @@ export default function Contact() {
               Get in touch
             </h1>
             <p className="text-xl sm:text-2xl text-white max-w-3xl mx-auto">
-              Talk to our team about how Ctrl Tower can help your business<br />
+              Talk to our team about how Control Tower can help your business<br />
               stay compliant, secure, and audit-ready.
             </p>
           </div>

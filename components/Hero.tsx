@@ -26,8 +26,9 @@ export default function Hero() {
               <span className="block sm:hidden">Control Tower simplifies SOC 2, GDPR, ISO 27001, and more - powered by AI.</span>
               {/* Desktop: break at 27001, */}
               <span className="hidden sm:block">
-                <span className="block">Control Tower simplifies SOC 2, GDPR, ISO 27001,</span>
-                <span className="block">and more - powered by AI.</span>
+                Control Tower simplifies SOC 2, GDPR, ISO 27001,
+                <br />
+                and more - powered by AI.
               </span>
             </p>
             
