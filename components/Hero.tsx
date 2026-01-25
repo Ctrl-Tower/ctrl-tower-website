@@ -22,8 +22,11 @@ export default function Hero() {
             </h1>
             
             <p className="text-base sm:text-xl md:text-2xl text-white/90 mb-8 max-w-2xl">
-              <span className="block">Control Tower simplifies SOC 2, GDPR, ISO 27001,</span>
-              <span className="block">and more - powered by AI.</span>
+              {/* Mobile: optimized line breaks, Desktop: original format */}
+              <span className="block sm:hidden">Control Tower simplifies SOC 2, GDPR, ISO 27001, and more</span>
+              <span className="block sm:hidden">- powered by AI.</span>
+              <span className="hidden sm:block">Control Tower simplifies SOC 2, GDPR, ISO 27001,</span>
+              <span className="hidden sm:block">and more - powered by AI.</span>
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -44,17 +47,22 @@ export default function Hero() {
             {/* Logo with gradient background overlay */}
             <div className="relative w-full max-w-sm mb-8">
               <div className="relative bg-gradient-to-br from-blue-950 via-blue-800 to-blue-400 rounded-lg p-4 overflow-hidden">
-                <Image
-                  src="/ctrl-tower-logo.png"
-                  alt="Ctrl Tower Logo"
-                  width={300}
-                  height={150}
-                  className="w-full h-auto"
-                  style={{ 
-                    objectFit: 'contain',
-                    mixBlendMode: 'screen'
-                  }}
-                />
+                <div className="relative">
+                  <Image
+                    src="/ctrl-tower-logo.png"
+                    alt="Ctrl Tower Logo"
+                    width={800}
+                    height={400}
+                    className="w-full h-auto"
+                    quality={100}
+                    priority
+                    unoptimized
+                    style={{ 
+                      objectFit: 'contain',
+                      imageRendering: 'crisp-edges'
+                    } as React.CSSProperties}
+                  />
+                </div>
               </div>
             </div>
           </div>

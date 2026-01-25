@@ -68,7 +68,18 @@ export default function Navbar() {
         {/* Mobile Menu - positioned at very top */}
         {isMenuOpen && (
           <div className="md:hidden fixed top-0 left-0 right-0 w-full bg-gray-900/95 backdrop-blur-md border-b border-gray-800 z-50">
-            <div className="px-4 py-4 space-y-4">
+            <div className="relative px-4 py-4 space-y-4">
+              {/* Close button (X) - iPhone only */}
+              <button
+                className="absolute top-4 right-4 text-white hover:text-blue-300 transition md:hidden"
+                onClick={() => setIsMenuOpen(false)}
+                aria-label="Close menu"
+              >
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
+              
               <Link href="/#features" className="block text-white" onClick={() => setIsMenuOpen(false)}>Features</Link>
               <Link href="/#solutions" className="block text-white" onClick={() => setIsMenuOpen(false)}>Solutions</Link>
               <Link href="/#pricing" className="block text-white" onClick={() => setIsMenuOpen(false)}>Pricing</Link>
