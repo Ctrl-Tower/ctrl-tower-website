@@ -68,14 +68,21 @@ export default function Hero() {
                 </div>
               </div>
             </div>
+            
+            {/* Dashboard on iPhone only - under logo, same size as logo square (40px x 40px) */}
+            <div className="block sm:hidden w-10 h-10 mb-8 relative overflow-hidden rounded-lg">
+              <div className="absolute inset-0" style={{ transform: 'scale(0.08)', transformOrigin: 'top left' }}>
+                <ComplianceDashboard />
+              </div>
+            </div>
           </div>
 
           {/* Right Content - Dashboard only */}
-          <div className="lg:col-span-6 xl:col-span-7 2xl:col-span-7 relative mt-8 lg:mt-16 xl:mt-20">
+          <div className="lg:col-span-6 xl:col-span-7 2xl:col-span-7 relative mt-8 lg:mt-0 xl:mt-32 2xl:mt-40">
             {/* iPhone: centered, Desktop: right-aligned with responsive scaling */}
             <div className="flex justify-center md:justify-end lg:justify-end">
-              {/* Desktop: scales down progressively, then hides when too compressed */}
-              <div className="w-full max-w-xs sm:max-w-sm md:max-w-md lg:w-80 xl:w-80 2xl:w-80 scale-100 sm:scale-90 md:scale-100 lg:scale-150 xl:scale-150 2xl:scale-150 origin-center md:origin-top-right hidden lg:block">
+              {/* Desktop: only shows when there's enough space to avoid intersection */}
+              <div className="w-full max-w-xs sm:max-w-sm md:max-w-md lg:w-80 xl:w-80 2xl:w-80 scale-100 sm:scale-90 md:scale-100 lg:scale-125 xl:scale-150 2xl:scale-150 origin-center md:origin-top-right hidden xl:block">
                 <ComplianceDashboard />
               </div>
             </div>
