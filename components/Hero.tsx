@@ -22,7 +22,13 @@ export default function Hero() {
             </h1>
             
             <p className="text-base sm:text-xl md:text-2xl text-white/90 mb-8 max-w-2xl leading-relaxed">
-              Control Tower simplifies SOC 2, GDPR, ISO 27001, and more - powered by AI.
+              {/* Mobile: continuous text */}
+              <span className="block sm:hidden">Control Tower simplifies SOC 2, GDPR, ISO 27001, and more - powered by AI.</span>
+              {/* Desktop: break at 27001, */}
+              <span className="hidden sm:block">
+                <span className="block">Control Tower simplifies SOC 2, GDPR, ISO 27001,</span>
+                <span className="block">and more - powered by AI.</span>
+              </span>
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
