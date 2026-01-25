@@ -9,7 +9,7 @@ export default function ComplianceDashboard() {
       </div>
       
       {/* Metrics section */}
-      <div className="p-6">
+      <div className="px-4 py-6">
         <div className="flex gap-4 mb-6">
           <div className="flex-1 bg-cyan-500/10 rounded-lg p-3 border border-cyan-400/20">
             <div className="text-2xl font-bold text-white mb-1">90%</div>
