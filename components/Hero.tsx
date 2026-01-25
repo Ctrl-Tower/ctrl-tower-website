@@ -69,11 +69,9 @@ export default function Hero() {
               </div>
             </div>
             
-            {/* Dashboard on iPhone only - under logo, same size as logo square (40px x 40px) */}
-            <div className="block sm:hidden w-10 h-10 mb-8 relative overflow-hidden rounded-lg">
-              <div className="absolute inset-0" style={{ transform: 'scale(0.08)', transformOrigin: 'top left' }}>
-                <ComplianceDashboard />
-              </div>
+            {/* Dashboard on iPhone only - under logo, same size as logo */}
+            <div className="block sm:hidden w-full max-w-sm mb-8">
+              <ComplianceDashboard />
             </div>
           </div>
 

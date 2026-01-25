@@ -41,7 +41,7 @@ export default function Contact() {
             <div className="mt-12 text-center">
               <p className="text-white mb-4">
                 Or contact us directly at{' '}
-                <a href="mailto:contact@ctrltower.org" className="text-blue-400 hover:underline font-medium">
+                <a href="mailto:contact@ctrltower.org" className="text-black hover:underline font-medium">
                   contact@ctrltower.org
                 </a>
               </p>
