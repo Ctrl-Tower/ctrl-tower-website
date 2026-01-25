@@ -10,7 +10,7 @@ export default function Hero() {
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Content */}
-          <div className="lg:col-span-6 xl:col-span-5">
+          <div className="lg:col-span-6 xl:col-span-5 2xl:col-span-5">
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
               {/* Mobile: 4 lines, Desktop: 2 lines */}
               <span className="block sm:hidden">Automate</span>
@@ -71,10 +71,11 @@ export default function Hero() {
           </div>
 
           {/* Right Content - Dashboard only */}
-          <div className="lg:col-span-6 xl:col-span-7 relative mt-8 lg:mt-0">
-            {/* iPhone: centered, Desktop: right-aligned */}
+          <div className="lg:col-span-6 xl:col-span-7 2xl:col-span-7 relative mt-8 lg:mt-0">
+            {/* iPhone: centered, Desktop: right-aligned with responsive scaling */}
             <div className="flex justify-center md:justify-end lg:justify-end">
-              <div className="w-full max-w-xs sm:max-w-sm md:max-w-md lg:w-80 scale-100 sm:scale-90 md:scale-100 lg:scale-150 origin-center md:origin-top-right">
+              {/* Desktop: scales down progressively, then hides when too compressed */}
+              <div className="w-full max-w-xs sm:max-w-sm md:max-w-md lg:w-64 xl:w-72 2xl:w-80 scale-100 sm:scale-90 md:scale-100 lg:scale-90 xl:scale-110 2xl:scale-150 origin-center md:origin-top-right hidden lg:block">
                 <ComplianceDashboard />
               </div>
             </div>
