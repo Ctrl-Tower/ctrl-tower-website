@@ -43,7 +43,7 @@ export default function FAQ() {
           {faqs.map((faq, index) => (
             <div
               key={index}
-              className="bg-gray-900/80 backdrop-blur-sm rounded-lg overflow-hidden hover:shadow-lg transition"
+              className="bg-blue-950/20 backdrop-blur-sm rounded-lg overflow-hidden hover:shadow-lg transition"
             >
               <button
                 className="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-blue-950/20 transition"
@@ -64,7 +64,7 @@ export default function FAQ() {
                 </svg>
               </button>
               {openIndex === index && (
-                <div className="px-6 py-4 bg-gradient-to-br from-blue-950/20 to-gray-900 text-white">
+                <div className="px-6 py-4 bg-gradient-to-br from-blue-950/20 to-blue-950/30 text-white">
                   {faq.answer}
                 </div>
               )}
