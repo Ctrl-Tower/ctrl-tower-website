@@ -47,24 +47,7 @@ export default function Hero() {
               </Link>
             </div>
             
-            {/* Logo */}
-            <div className="relative w-40 h-40 sm:w-48 sm:h-48 md:w-56 md:h-56 mb-8 rounded-full overflow-hidden">
-              <Image
-                src="/ctrl-tower-logo.png"
-                alt="Ctrl Tower Logo"
-                width={400}
-                height={400}
-                className="w-full h-full object-cover object-top"
-                quality={100}
-                priority
-                unoptimized
-                style={{ 
-                  imageRendering: '-webkit-optimize-contrast'
-                } as React.CSSProperties}
-              />
-            </div>
-            
-            {/* Dashboard on iPhone only - under logo, same size as logo */}
+            {/* Dashboard on iPhone only */}
             <div className="block sm:hidden w-full max-w-sm mb-8">
               <ComplianceDashboard />
             </div>
