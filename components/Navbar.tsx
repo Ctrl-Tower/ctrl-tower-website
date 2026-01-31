@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -22,20 +23,28 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-12 md:h-20">
           {/* Logo and text */}
           <div className="flex items-center gap-3" style={{ marginLeft: 0 }}>
-            {/* Logo - always visible on iPhone and desktop, clickable on iPhone to scroll to top */}
+            {/* Logo - always visible on iPhone and desktop, clickable to scroll to top */}
             <a 
               href="#"
               onClick={(e) => {
                 e.preventDefault();
                 window.scrollTo({ top: 0, behavior: 'smooth' });
               }}
-              className="md:pointer-events-auto cursor-pointer"
+              className="md:pointer-events-auto cursor-pointer flex-shrink-0"
             >
-              <div className="relative w-10 h-10 rounded-full bg-gradient-to-b from-sky-300 to-sky-500 flex items-end justify-center overflow-hidden flex-shrink-0 aspect-square">
-                <div className="absolute inset-0 bg-gradient-to-b from-sky-200 to-sky-400"></div>
-                <div className="absolute top-1 left-2 w-3 h-2 bg-white/80 rounded-full"></div>
-                <div className="absolute top-1 right-2 w-2 h-2 bg-white/80 rounded-full"></div>
-                <div className="absolute bottom-0 left-0 right-0 h-4 bg-gradient-to-b from-green-500 to-green-600 rounded-t-full"></div>
+              <div className="w-10 h-10 rounded-full overflow-hidden">
+                <Image
+                  src="/ctrl-tower-logo.png"
+                  alt="Ctrl Tower Logo"
+                  width={40}
+                  height={40}
+                  className="w-full h-full object-cover object-top"
+                  quality={100}
+                  unoptimized
+                  style={{ 
+                    imageRendering: '-webkit-optimize-contrast'
+                  } as React.CSSProperties}
+                />
               </div>
             </a>
             {/* Text - hidden on iPhone when scrolled, always visible on desktop */}
