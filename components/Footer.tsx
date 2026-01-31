@@ -1,6 +1,6 @@
 export default function Footer() {
   return (
-    <footer className="relative bg-gradient-to-b from-blue-950 via-blue-800 to-blue-400 backdrop-blur-sm text-white py-12 px-4 sm:px-6 lg:px-8">
+    <footer className="relative backdrop-blur-sm text-white py-12 px-4 sm:px-6 lg:px-8 z-10">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           <div>

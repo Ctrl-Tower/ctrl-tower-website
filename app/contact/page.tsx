@@ -8,10 +8,10 @@ import ParticleBackground from '@/components/ParticleBackground';
 
 export default function Contact() {
   return (
-    <main className="min-h-screen relative">
+    <main className="min-h-screen relative bg-gradient-to-b from-blue-950 via-blue-900 to-blue-950">
       <ParticleBackground />
       <Navbar />
-      <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-blue-950 via-blue-800 to-blue-400">
+      <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="text-center mb-16">
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-6">

@@ -9,10 +9,10 @@ export const metadata = {
 
 export default function PrivacyPolicy() {
   return (
-    <main className="min-h-screen relative">
+    <main className="min-h-screen relative bg-gradient-to-b from-blue-950 via-blue-900 to-blue-950">
       <ParticleBackground />
       <Navbar />
-      <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-gray-900 via-blue-950/20 to-gray-900">
+      <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-4xl mx-auto relative z-10 text-white">
           <h1 className="text-4xl sm:text-5xl font-bold text-white mb-8">Privacy Policy</h1>
           <p className="mb-4 text-white">Effective date: December 2, 2025</p>

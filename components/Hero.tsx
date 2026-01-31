@@ -6,7 +6,7 @@ import ComplianceDashboard from './ComplianceDashboard';
 
 export default function Hero() {
   return (
-    <section className="relative pt-16 md:pt-20 pb-20 bg-gradient-to-br from-blue-950 via-blue-800 to-blue-400 overflow-x-hidden min-h-screen">
+    <section className="relative pt-16 md:pt-20 pb-20 overflow-x-hidden min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Content */}
@@ -49,7 +49,7 @@ export default function Hero() {
             
             {/* Logo with gradient background overlay */}
             <div className="relative w-full max-w-sm mb-8">
-              <div className="relative bg-gradient-to-br from-blue-950 via-blue-800 to-blue-400 rounded-lg p-4 overflow-hidden">
+              <div className="relative bg-blue-950/50 rounded-lg p-4 overflow-hidden">
                 <div className="relative">
                   <Image
                     src="/ctrl-tower-logo.png"
@@ -77,10 +77,10 @@ export default function Hero() {
 
           {/* Right Content - Dashboard only */}
           <div className="lg:col-span-6 xl:col-span-7 2xl:col-span-7 relative mt-8 lg:mt-0 xl:mt-32 2xl:mt-40">
-            {/* iPhone: centered, Desktop: right-aligned with responsive scaling */}
+            {/* iPad and Desktop: right-aligned with responsive scaling */}
             <div className="flex justify-center md:justify-end lg:justify-end">
-              {/* Desktop: only shows when there's enough space to avoid intersection */}
-              <div className="w-full max-w-xs sm:max-w-sm md:max-w-md lg:w-80 xl:w-80 2xl:w-80 scale-100 sm:scale-90 md:scale-100 lg:scale-125 xl:scale-150 2xl:scale-150 origin-center md:origin-top-right hidden xl:block">
+              {/* Shows on iPad (md) and larger screens */}
+              <div className="w-full max-w-xs sm:max-w-sm md:max-w-md lg:w-80 xl:w-80 2xl:w-80 scale-100 sm:scale-90 md:scale-100 lg:scale-125 xl:scale-150 2xl:scale-150 origin-center md:origin-top-right hidden md:block">
                 <ComplianceDashboard />
               </div>
             </div>
