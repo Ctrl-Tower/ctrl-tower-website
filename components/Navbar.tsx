@@ -51,7 +51,7 @@ export default function Navbar() {
             <a href="/" className={`text-xl font-semibold text-white transition-opacity duration-300 ${
               isScrolled ? 'opacity-0 md:opacity-100' : 'opacity-100'
             }`}>
-              Control Tower
+              Ctrl Tower
             </a>
           </div>
           

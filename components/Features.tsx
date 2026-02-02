@@ -19,7 +19,7 @@ export default function Features() {
   ];
 
   return (
-    <section id="solutions" className="py-20 px-4 sm:px-6 lg:px-8 relative z-10">
+    <section id="solutions" className="pt-20 pb-8 px-4 sm:px-6 lg:px-8 relative z-10">
       <div className="max-w-7xl mx-auto">
         <h2 className="text-4xl sm:text-5xl font-bold text-center text-white mb-4">
           Built for automated compliance
@@ -44,17 +44,6 @@ export default function Features() {
           ))}
         </div>
 
-        <div className="mt-16 bg-gradient-to-br from-blue-950/40 to-blue-950/30 backdrop-blur-sm p-8 rounded-xl shadow-lg">
-          <h3 className="text-2xl font-bold text-white mb-4">
-            Understand your compliance status
-          </h3>
-          <p className="text-white mb-6">
-            See how your systems, policies, and practices align with SOC 2, ISO 27001, HIPAA, and other frameworks in real time.
-          </p>
-          <div className="bg-gradient-to-br from-blue-950/40 to-blue-800/40 rounded-lg p-8 h-64 flex items-center justify-center">
-            <p className="text-white">Dashboard visualization</p>
-          </div>
-        </div>
       </div>
     </section>
   );
