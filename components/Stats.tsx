@@ -34,10 +34,10 @@ export default function Stats() {
   const standards = ['SOC 2', 'GDPR', 'ISO 27001', 'NIST', 'HIPAA'];
 
   return (
-    <section className="pt-8 pb-20 px-4 sm:px-6 lg:px-8 relative z-10">
+    <section className="pt-4 pb-20 px-4 sm:px-6 lg:px-8 relative z-10">
       <div className="max-w-7xl mx-auto">
         {/* Dashboard Visualization */}
-        <div id="features" className="mb-16 bg-gradient-to-br from-blue-950/40 to-blue-950/30 backdrop-blur-sm p-6 sm:p-8 rounded-xl shadow-lg scroll-mt-14 md:scroll-mt-24">
+        <div id="features" className="mb-16 bg-gradient-to-br from-blue-950/40 to-blue-950/30 backdrop-blur-sm p-6 sm:p-8 rounded-xl shadow-lg scroll-mt-[48px] md:scroll-mt-[80px]">
           <h3 className="text-2xl sm:text-3xl font-bold text-white mb-4 text-center">
             Understand your compliance status
           </h3>
@@ -61,7 +61,7 @@ export default function Stats() {
           </div>
         </div>
 
-        <h2 className="text-3xl sm:text-4xl font-bold text-center text-white mb-12">
+        <h2 id="about" className="text-3xl sm:text-4xl font-bold text-center text-white mb-12 scroll-mt-14 md:scroll-mt-24">
           Compliance has changed how businesses operate…
         </h2>
         
@@ -79,14 +79,14 @@ export default function Stats() {
           ))}
         </div>
 
-        {/* Additional Stats - 3 squares */}
-        <div className="grid grid-cols-3 gap-4 sm:gap-8 mb-8">
+        {/* Additional Stats */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           {additionalStats.map((stat, index) => (
-            <div key={index} className="text-center p-4 sm:p-8 rounded-2xl bg-blue-950/30 backdrop-blur-sm hover:shadow-lg transition aspect-square flex flex-col items-center justify-center">
-              <div className="text-3xl sm:text-5xl md:text-6xl font-bold bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent mb-2">
+            <div key={index} className="text-center p-8 rounded-2xl bg-blue-950/30 backdrop-blur-sm hover:shadow-lg transition">
+              <div className="text-5xl sm:text-6xl font-bold bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent mb-2">
                 {stat.number}
               </div>
-              <div className="text-sm sm:text-lg text-white">
+              <div className="text-lg text-white">
                 {stat.label}
               </div>
             </div>

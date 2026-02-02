@@ -60,14 +60,14 @@ export default function Navbar() {
             <Link href="/#features" className="text-white hover:text-blue-300 transition">
               Features
             </Link>
-            <Link href="/#solutions" className="text-white hover:text-blue-300 transition">
-              Solutions
+            <Link href="/#about" className="text-white hover:text-blue-300 transition">
+              About Us
             </Link>
             <Link href="/#pricing" className="text-white hover:text-blue-300 transition">
               Pricing
             </Link>
-            <Link href="/#about" className="text-white hover:text-blue-300 transition">
-              About Us
+            <Link href="/#solutions" className="text-white hover:text-blue-300 transition">
+              Solutions
             </Link>
             <Link href="/contact" className="bg-gradient-to-r from-cyan-400 to-blue-500 text-white px-6 py-2.5 rounded-lg font-medium hover:from-cyan-500 hover:to-blue-600 transition shadow-lg">
               Take a platform tour
@@ -101,9 +101,9 @@ export default function Navbar() {
               </button>
               
               <Link href="/#features" className="block text-white" onClick={() => setIsMenuOpen(false)}>Features</Link>
-              <Link href="/#solutions" className="block text-white" onClick={() => setIsMenuOpen(false)}>Solutions</Link>
-              <Link href="/#pricing" className="block text-white" onClick={() => setIsMenuOpen(false)}>Pricing</Link>
               <Link href="/#about" className="block text-white" onClick={() => setIsMenuOpen(false)}>About Us</Link>
+              <Link href="/#pricing" className="block text-white" onClick={() => setIsMenuOpen(false)}>Pricing</Link>
+              <Link href="/#solutions" className="block text-white" onClick={() => setIsMenuOpen(false)}>Solutions</Link>
               <Link href="/contact" className="block w-full bg-gradient-to-r from-cyan-400 to-blue-500 text-white px-6 py-2.5 rounded-lg font-medium hover:from-cyan-500 hover:to-blue-600 transition text-center" onClick={() => setIsMenuOpen(false)}>
                 Take a platform tour
               </Link>
