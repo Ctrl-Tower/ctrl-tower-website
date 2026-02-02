@@ -34,7 +34,7 @@ export default function Stats() {
   const standards = ['SOC 2', 'GDPR', 'ISO 27001', 'NIST', 'HIPAA'];
 
   return (
-    <section className="pt-4 pb-20 px-4 sm:px-6 lg:px-8 relative z-10">
+    <section className="pt-4 pb-20 px-2 sm:px-6 lg:px-8 relative z-10">
       <div className="max-w-7xl mx-auto">
         {/* Dashboard Visualization */}
         <div id="features" className="mb-16 bg-gradient-to-br from-blue-950/40 to-blue-950/30 backdrop-blur-sm p-6 sm:p-8 rounded-xl shadow-lg scroll-mt-[48px] md:scroll-mt-[80px]">
