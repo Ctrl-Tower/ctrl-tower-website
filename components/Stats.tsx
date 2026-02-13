@@ -44,20 +44,38 @@ export default function Stats() {
           <p className="text-white mb-6 text-center max-w-3xl mx-auto">
             See how your systems, policies, and practices align with SOC 2, ISO 27001, HIPAA, and other frameworks in real time.
           </p>
-          <div className="rounded-lg overflow-hidden">
-            <Image
-              src="/platform-demo.png"
-              alt="Ctrl Tower Platform Demo"
-              width={1600}
-              height={800}
-              className="w-full h-auto"
-              quality={100}
-              priority
-              unoptimized
-              style={{ 
-                imageRendering: '-webkit-optimize-contrast'
-              } as React.CSSProperties}
-            />
+          <div className="rounded-lg overflow-hidden w-full min-w-0">
+            <div className="flex flex-nowrap items-center justify-center gap-6 mx-auto flex-shrink-0" style={{ width: '1056px' }}>
+              <div className="flex-shrink-0 w-[480px] rounded-lg overflow-hidden">
+                <Image
+                  src="/soc2-assessment.png"
+                  alt="SOC2 Assessment"
+                  width={480}
+                  height={360}
+                  className="w-full h-auto block"
+                  quality={100}
+                  unoptimized
+                  style={{ imageRendering: '-webkit-optimize-contrast' } as React.CSSProperties}
+                />
+              </div>
+              <div className="flex-shrink-0 flex items-center justify-center w-14" aria-hidden="true">
+                <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                  <path d="M10 28h32m0 0l-10-10m10 10l-10 10" stroke="#90EE90" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round"/>
+                </svg>
+              </div>
+              <div className="flex-shrink-0 w-[480px] rounded-lg overflow-hidden">
+                <Image
+                  src="/questionnaire-complete.png"
+                  alt="Questionnaire Complete"
+                  width={480}
+                  height={360}
+                  className="w-full h-auto block"
+                  quality={100}
+                  unoptimized
+                  style={{ imageRendering: '-webkit-optimize-contrast' } as React.CSSProperties}
+                />
+              </div>
+            </div>
           </div>
         </div>
 
