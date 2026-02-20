@@ -21,6 +21,12 @@ body {
   }
 }
 
+/* Prevent transparency checkerboard on compliance logos */
+.compliance-logos img,
+.compliance-logos [data-nimg] {
+  background-color: #ffffff !important;
+}
+
 /* Hide Cal.com branding and logo */
 [data-cal-namespace] a[href*="cal.com"],
 [data-cal-namespace] img[alt*="Cal.com"],

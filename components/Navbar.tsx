@@ -10,7 +10,9 @@ export default function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
+      const scrolled = window.scrollY > 50;
+      setIsScrolled(scrolled);
+      if (scrolled) setIsMenuOpen(false);
     };
 
     window.addEventListener('scroll', handleScroll);
@@ -47,24 +49,23 @@ export default function Navbar() {
                 />
               </div>
             </a>
-            {/* Text - hidden on iPhone when scrolled, always visible on desktop */}
+            {/* Text - hidden when scrolled on all devices */}
             <a href="/" className={`text-xl font-semibold text-white transition-opacity duration-300 ${
-              isScrolled ? 'opacity-0 md:opacity-100' : 'opacity-100'
+              isScrolled ? 'opacity-0 pointer-events-none' : 'opacity-100'
             }`}>
               Ctrl Tower
             </a>
           </div>
           
-          {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          {/* Desktop Navigation - hidden when scrolled */}
+          <div className={`hidden md:flex items-center space-x-8 transition-opacity duration-300 ${
+            isScrolled ? 'opacity-0 pointer-events-none' : 'opacity-100'
+          }`}>
             <Link href="/#features" className="text-white hover:text-blue-300 transition">
               Features
             </Link>
             <Link href="/#about" className="text-white hover:text-blue-300 transition">
               About Us
-            </Link>
-            <Link href="/#pricing" className="text-white hover:text-blue-300 transition">
-              Pricing
             </Link>
             <Link href="/#solutions" className="text-white hover:text-blue-300 transition">
               Solutions
@@ -74,9 +75,11 @@ export default function Navbar() {
             </Link>
           </div>
 
-          {/* Mobile Navigation - Hamburger Menu */}
+          {/* Mobile Navigation - Hamburger Menu, hidden when scrolled */}
           <button
-            className="md:hidden text-white"
+            className={`md:hidden text-white transition-opacity duration-300 ${
+              isScrolled ? 'opacity-0 pointer-events-none' : 'opacity-100'
+            }`}
             onClick={() => setIsMenuOpen(!isMenuOpen)}
           >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -102,7 +105,6 @@ export default function Navbar() {
               
               <Link href="/#features" className="block text-white" onClick={() => setIsMenuOpen(false)}>Features</Link>
               <Link href="/#about" className="block text-white" onClick={() => setIsMenuOpen(false)}>About Us</Link>
-              <Link href="/#pricing" className="block text-white" onClick={() => setIsMenuOpen(false)}>Pricing</Link>
               <Link href="/#solutions" className="block text-white" onClick={() => setIsMenuOpen(false)}>Solutions</Link>
               <Link href="/contact" className="block w-full bg-gradient-to-r from-cyan-400 to-blue-500 text-white px-6 py-2.5 rounded-lg font-medium hover:from-cyan-500 hover:to-blue-600 transition text-center" onClick={() => setIsMenuOpen(false)}>
                 Take a platform tour

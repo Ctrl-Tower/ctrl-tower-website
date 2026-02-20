@@ -1,38 +1,6 @@
 import Image from 'next/image';
 
 export default function Stats() {
-  const stats = [
-    {
-      number: '80%',
-      label: 'Time saved vs manual compliance',
-    },
-    {
-      number: '95%',
-      label: 'Compliance gaps auto-identified',
-    },
-    {
-      number: '60%',
-      label: 'Auto-fixable items',
-    },
-  ];
-
-  const additionalStats = [
-    {
-      number: '90%',
-      label: 'Coverage',
-    },
-    {
-      number: '10%',
-      label: 'Issues',
-    },
-    {
-      number: '120',
-      label: 'Controls',
-    },
-  ];
-
-  const standards = ['SOC 2', 'GDPR', 'ISO 27001', 'NIST', 'HIPAA'];
-
   return (
     <section className="pt-4 pb-20 px-2 sm:px-6 lg:px-8 relative z-10">
       <div className="max-w-7xl mx-auto">
@@ -83,123 +51,82 @@ export default function Stats() {
           Compliance has changed how businesses operate…
         </h2>
         
-        {/* Main Stats */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
-          {stats.map((stat, index) => (
-            <div key={index} className="text-center p-8 rounded-2xl bg-blue-950/30 backdrop-blur-sm hover:shadow-lg transition">
-              <div className="text-5xl sm:text-6xl font-bold bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent mb-2">
-                {stat.number}
-              </div>
-              <div className="text-lg text-white">
-                {stat.label}
-              </div>
-            </div>
-          ))}
-        </div>
+        {/* Compliance Standards - same size squares as stats */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 compliance-logos">
+          {/* SOC 2 - AICPA SOC logo */}
+          <a href="https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2" target="_blank" rel="noopener noreferrer" className="relative aspect-square rounded-2xl overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition backdrop-blur-sm hover:shadow-lg group block" style={{ backgroundColor: '#ffffff' }}>
+            <img
+              src="/soc2-logo.png"
+              alt="AICPA SOC for Service Organizations"
+              className="absolute inset-0 w-full h-full object-contain p-6"
+              style={{ imageRendering: '-webkit-optimize-contrast' }}
+            />
+            <div className="absolute bottom-6 right-3 w-14 h-9 bg-white" aria-hidden="true" />
+          </a>
 
-        {/* Additional Stats */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
-          {additionalStats.map((stat, index) => (
-            <div key={index} className="text-center p-8 rounded-2xl bg-blue-950/30 backdrop-blur-sm hover:shadow-lg transition">
-              <div className="text-5xl sm:text-6xl font-bold bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent mb-2">
-                {stat.number}
-              </div>
-              <div className="text-lg text-white">
-                {stat.label}
-              </div>
-            </div>
-          ))}
-        </div>
+          {/* GDPR - Official logo */}
+          <a href="https://gdpr-info.eu/" target="_blank" rel="noopener noreferrer" className="relative aspect-square rounded-2xl overflow-hidden border border-yellow-400/30 hover:border-yellow-400/60 transition backdrop-blur-sm hover:shadow-lg group block" style={{ backgroundColor: '#ffffff' }}>
+            <img
+              src="/gdpr-logo.png"
+              alt="GDPR - General Data Protection Regulation"
+              className="absolute inset-0 w-full h-full object-contain p-6"
+              style={{ imageRendering: '-webkit-optimize-contrast' }}
+            />
+          </a>
 
-        {/* Compliance Standards */}
-        <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
-          {/* SOC 2 - US Flag with star rows */}
-          <div className="relative w-[70px] h-[36px] sm:w-[90px] sm:h-[44px] rounded-lg overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition flex items-center justify-center">
-            <div className="absolute inset-0 bg-[#002868]">
-              {/* US Stars - two horizontal rows at top and bottom */}
-              <div className="absolute top-[2px] left-0 right-0 flex justify-around opacity-50">
-                {[...Array(5)].map((_, i) => <span key={i} className="text-white text-[8px] sm:text-[10px]">★</span>)}
-              </div>
-              <div className="absolute bottom-[2px] left-0 right-0 flex justify-around opacity-50">
-                {[...Array(5)].map((_, i) => <span key={i} className="text-white text-[8px] sm:text-[10px]">★</span>)}
-              </div>
+          {/* ISO 27001 - Official logo */}
+          <div className="relative aspect-square rounded-2xl overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition backdrop-blur-sm hover:shadow-lg group" style={{ backgroundColor: '#ffffff' }}>
+            <div className="absolute inset-0 flex items-center justify-center p-1 pointer-events-none">
+              <Image
+                src="/iso27001-logo.png"
+                alt="ISO 27001"
+                width={200}
+                height={100}
+                className="w-full h-full max-w-full max-h-full object-contain"
+                quality={100}
+                unoptimized
+                style={{ imageRendering: '-webkit-optimize-contrast' } as React.CSSProperties}
+              />
             </div>
-            <span className="relative text-sm sm:text-base font-semibold text-white">SOC 2</span>
+            <a href="https://www.iso.org/standard/27001" target="_blank" rel="noopener noreferrer" className="absolute inset-0 z-10" aria-label="Visit ISO 27001 official website" />
           </div>
 
-          {/* GDPR - EU Flag with circular stars */}
-          <div className="relative w-[70px] h-[36px] sm:w-[90px] sm:h-[44px] rounded-lg overflow-hidden border border-yellow-400/30 hover:border-yellow-400/60 transition flex items-center justify-center">
-            <div className="absolute inset-0 bg-[#003399]">
-              {/* EU Stars in circle pattern */}
-              <svg className="absolute inset-0 w-full h-full opacity-40" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet">
-                {[...Array(12)].map((_, i) => {
-                  const angle = (i * 30 - 90) * (Math.PI / 180);
-                  const x = 50 + 35 * Math.cos(angle);
-                  const y = 50 + 35 * Math.sin(angle);
-                  return (
-                    <text
-                      key={i}
-                      x={x}
-                      y={y}
-                      textAnchor="middle"
-                      dominantBaseline="middle"
-                      fill="#FFCC00"
-                      fontSize="12"
-                    >★</text>
-                  );
-                })}
-              </svg>
+          {/* NIST - Official logo */}
+          <div className="relative aspect-square rounded-2xl overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition backdrop-blur-sm hover:shadow-lg group" style={{ backgroundColor: '#ffffff' }}>
+            <div className="absolute inset-0 flex items-center justify-center p-6 pointer-events-none">
+              <Image
+                src="/nist-logo.png"
+                alt="NIST - National Institute of Standards and Technology"
+                width={200}
+                height={80}
+                className="w-full max-w-[85%] h-auto object-contain"
+                quality={100}
+                unoptimized
+                style={{ imageRendering: '-webkit-optimize-contrast' } as React.CSSProperties}
+              />
             </div>
-            <span className="relative text-sm sm:text-base font-semibold text-white">GDPR</span>
+            <a href="https://www.nist.gov/" target="_blank" rel="noopener noreferrer" className="absolute inset-0 z-10" aria-label="Visit NIST official website" />
           </div>
 
-          {/* ISO 27001 - Globe */}
-          <div className="relative w-[70px] h-[36px] sm:w-[90px] sm:h-[44px] rounded-lg overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition flex items-center justify-center">
-            <div className="absolute inset-0 bg-blue-950/80">
-              {/* Globe with intersecting lines */}
-              <svg className="absolute inset-0 w-full h-full opacity-25" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet">
-                {/* Globe circle */}
-                <circle cx="50" cy="50" r="35" fill="none" stroke="white" strokeWidth="2"/>
-                {/* Vertical ellipse (meridian) */}
-                <ellipse cx="50" cy="50" rx="15" ry="35" fill="none" stroke="white" strokeWidth="1.5"/>
-                {/* Horizontal line (equator) */}
-                <line x1="15" y1="50" x2="85" y2="50" stroke="white" strokeWidth="1.5"/>
-                {/* Latitude lines */}
-                <ellipse cx="50" cy="50" rx="30" ry="12" fill="none" stroke="white" strokeWidth="1"/>
-                <ellipse cx="50" cy="35" rx="22" ry="8" fill="none" stroke="white" strokeWidth="1"/>
-                <ellipse cx="50" cy="65" rx="22" ry="8" fill="none" stroke="white" strokeWidth="1"/>
-              </svg>
-            </div>
-            <span className="relative text-xs sm:text-sm font-semibold text-white">ISO 27001</span>
-          </div>
+          {/* HIPAA - Official logo */}
+          <a href="https://www.hhs.gov/hipaa" target="_blank" rel="noopener noreferrer" className="relative aspect-square rounded-2xl overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition backdrop-blur-sm hover:shadow-lg group block" style={{ backgroundColor: '#ffffff' }}>
+            <img
+              src="/hipaa-logo.png"
+              alt="HIPAA - Health Insurance Portability and Accountability Act"
+              className="absolute inset-0 w-full h-full object-contain p-6"
+              style={{ imageRendering: '-webkit-optimize-contrast' }}
+            />
+          </a>
 
-          {/* NIST - US Flag with star rows */}
-          <div className="relative w-[70px] h-[36px] sm:w-[90px] sm:h-[44px] rounded-lg overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition flex items-center justify-center">
-            <div className="absolute inset-0 bg-[#002868]">
-              {/* US Stars - two horizontal rows at top and bottom */}
-              <div className="absolute top-[2px] left-0 right-0 flex justify-around opacity-50">
-                {[...Array(5)].map((_, i) => <span key={i} className="text-white text-[8px] sm:text-[10px]">★</span>)}
-              </div>
-              <div className="absolute bottom-[2px] left-0 right-0 flex justify-around opacity-50">
-                {[...Array(5)].map((_, i) => <span key={i} className="text-white text-[8px] sm:text-[10px]">★</span>)}
-              </div>
-            </div>
-            <span className="relative text-sm sm:text-base font-semibold text-white">NIST</span>
-          </div>
-
-          {/* HIPAA - US Flag with star rows */}
-          <div className="relative w-[70px] h-[36px] sm:w-[90px] sm:h-[44px] rounded-lg overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition flex items-center justify-center">
-            <div className="absolute inset-0 bg-[#002868]">
-              {/* US Stars - two horizontal rows at top and bottom */}
-              <div className="absolute top-[2px] left-0 right-0 flex justify-around opacity-50">
-                {[...Array(5)].map((_, i) => <span key={i} className="text-white text-[8px] sm:text-[10px]">★</span>)}
-              </div>
-              <div className="absolute bottom-[2px] left-0 right-0 flex justify-around opacity-50">
-                {[...Array(5)].map((_, i) => <span key={i} className="text-white text-[8px] sm:text-[10px]">★</span>)}
-              </div>
-            </div>
-            <span className="relative text-sm sm:text-base font-semibold text-white">HIPAA</span>
-          </div>
+          {/* PCI DSS - Official logo */}
+          <a href="https://www.pcisecuritystandards.org/" target="_blank" rel="noopener noreferrer" className="relative aspect-square rounded-2xl overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition backdrop-blur-sm hover:shadow-lg group block" style={{ backgroundColor: '#ffffff' }}>
+            <img
+              src="/pci-dss-compliant.png"
+              alt="PCI DSS Compliant"
+              className="absolute inset-0 w-full h-full object-contain p-2"
+              style={{ imageRendering: '-webkit-optimize-contrast' }}
+            />
+          </a>
         </div>
       </div>
     </section>
