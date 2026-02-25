@@ -5,7 +5,7 @@ import { useState } from 'react';
 const faqs = [
   {
     question: 'How does Ctrl Tower reduce hallucinations?',
-    answer: 'We use RAG (Retrieval-Augmented Generation) grounded in real SOC 2 documentation and verified control databases. The model never answers ungrounded — all outputs cite supporting sources.',
+    answer: 'We use RAG (Retrieval Augmented Generation) grounded in real SOC 2 documentation and verified control databases. The model never answers ungrounded. All outputs cite supporting sources.',
   },
   {
     question: 'Does it actually modify my cloud setup?',
@@ -13,19 +13,19 @@ const faqs = [
   },
   {
     question: 'Is my data safe?',
-    answer: 'Yes — the entire agent runs within your internal environment. No customer data is sent to our servers.',
+    answer: 'Yes, the entire agent runs within your internal environment. No customer data is sent to our servers.',
   },
   {
     question: 'Can it generate full audit evidence?',
-    answer: 'Yes — it collects screenshots, logs, or config files as evidence and packages them into auditor-ready reports.',
+    answer: 'Yes, it collects screenshots, logs, or config files as evidence and packages them into auditor ready reports.',
   },
   {
-    question: 'How is this different from Vanta or Drata?',
-    answer: 'They identify what\'s wrong. Ctrl Tower identifies, recommends, and helps fix it — while maintaining traceability and human oversight.',
+    question: 'How is this different from other compliance automation platforms?',
+    answer: 'They identify what\'s wrong. Ctrl Tower identifies, recommends, and helps fix it while maintaining traceability and human oversight.',
   },
   {
     question: 'Do I still need an auditor?',
-    answer: 'Yes — Ctrl Tower helps prepare everything for auditor sign-off, but does not replace third-party certification.',
+    answer: 'Yes, Ctrl Tower helps prepare everything for auditor sign off, but does not replace third party certification.',
   },
 ];
 

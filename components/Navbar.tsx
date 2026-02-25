@@ -6,13 +6,12 @@ import Image from 'next/image';
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
-      const scrolled = window.scrollY > 50;
-      setIsScrolled(scrolled);
-      if (scrolled) setIsMenuOpen(false);
+      if (window.scrollY > 50) {
+        setIsMenuOpen(false);
+      }
     };
 
     window.addEventListener('scroll', handleScroll);
@@ -20,7 +19,7 @@ export default function Navbar() {
   }, []);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 w-full bg-transparent z-50">
+    <nav className="fixed top-0 left-0 right-0 w-full bg-blue-950 z-50 shadow-md">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-12 md:h-20">
           {/* Logo and text */}
@@ -49,18 +48,12 @@ export default function Navbar() {
                 />
               </div>
             </a>
-            {/* Text - hidden when scrolled on all devices */}
-            <a href="/" className={`text-xl font-semibold text-white transition-opacity duration-300 ${
-              isScrolled ? 'opacity-0 pointer-events-none' : 'opacity-100'
-            }`}>
+            <a href="/" className="text-xl font-semibold text-white">
               Ctrl Tower
             </a>
           </div>
           
-          {/* Desktop Navigation - hidden when scrolled */}
-          <div className={`hidden md:flex items-center space-x-8 transition-opacity duration-300 ${
-            isScrolled ? 'opacity-0 pointer-events-none' : 'opacity-100'
-          }`}>
+          <div className="hidden md:flex items-center space-x-8">
             <Link href="/#features" className="text-white hover:text-blue-300 transition">
               Features
             </Link>
@@ -75,11 +68,8 @@ export default function Navbar() {
             </Link>
           </div>
 
-          {/* Mobile Navigation - Hamburger Menu, hidden when scrolled */}
           <button
-            className={`md:hidden text-white transition-opacity duration-300 ${
-              isScrolled ? 'opacity-0 pointer-events-none' : 'opacity-100'
-            }`}
+            className="md:hidden text-white"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
           >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -88,9 +78,8 @@ export default function Navbar() {
           </button>
         </div>
         
-        {/* Mobile Menu - positioned at very top */}
         {isMenuOpen && (
-          <div className="md:hidden fixed top-0 left-0 right-0 w-full bg-gray-900/95 backdrop-blur-md border-b border-gray-800 z-50">
+          <div className="md:hidden fixed top-0 left-0 right-0 w-full bg-blue-950 backdrop-blur-md border-b border-blue-900 z-50">
             <div className="relative px-4 py-4 space-y-4">
               {/* Close button (X) - iPhone only */}
               <button
