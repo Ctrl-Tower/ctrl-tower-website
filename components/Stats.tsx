@@ -52,7 +52,7 @@ export default function Stats() {
         </h2>
         
         {/* Compliance Standards - same size squares as stats */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 compliance-logos">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto compliance-logos">
           {/* SOC 2 - AICPA SOC logo */}
           <a href="https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2" target="_blank" rel="noopener noreferrer" className="relative aspect-square rounded-2xl overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition backdrop-blur-sm hover:shadow-lg group block" style={{ backgroundColor: '#ffffff' }}>
             <img
