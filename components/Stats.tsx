@@ -1,6 +1,13 @@
 import Image from 'next/image';
 
 export default function Stats() {
+  const demoFlowSteps = [
+    { src: '/ct-pilot-demo3-latest.PNG', label: 'Gap Analysis', alt: 'Gap Analysis view' },
+    { src: '/ct-pilot-demo4-latest.PNG', label: 'Risk Register', alt: 'Risk Register view' },
+    { src: '/ct-pilot-demo5-latest.PNG', label: 'Controls', alt: 'Controls view' },
+    { src: '/ct-pilot-demo6-latest.PNG', label: 'Implementation', alt: 'Implementation view' },
+  ];
+
   return (
     <section className="pt-4 pb-20 px-2 sm:px-6 lg:px-8 relative z-10">
       <div className="max-w-7xl mx-auto">
@@ -13,36 +20,138 @@ export default function Stats() {
             See how your systems, policies, and practices align with SOC 2, ISO 27001, HIPAA, and other frameworks in real time.
           </p>
           <div className="rounded-lg overflow-hidden w-full min-w-0">
-            <div className="flex flex-nowrap items-center justify-center gap-6 mx-auto flex-shrink-0" style={{ width: '1056px' }}>
-              <div className="flex-shrink-0 w-[480px] rounded-lg overflow-hidden">
-                <Image
-                  src="/soc2-assessment.png"
-                  alt="SOC2 Assessment"
-                  width={480}
-                  height={360}
-                  className="w-full h-auto block"
-                  quality={100}
-                  unoptimized
-                  style={{ imageRendering: '-webkit-optimize-contrast' } as React.CSSProperties}
-                />
-              </div>
-              <div className="flex-shrink-0 flex items-center justify-center w-14" aria-hidden="true">
-                <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
-                  <path d="M10 28h32m0 0l-10-10m10 10l-10 10" stroke="#90EE90" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round"/>
-                </svg>
-              </div>
-              <div className="flex-shrink-0 w-[480px] rounded-lg overflow-hidden">
-                <Image
-                  src="/questionnaire-complete.png"
-                  alt="Questionnaire Complete"
-                  width={480}
-                  height={360}
-                  className="w-full h-auto block"
-                  quality={100}
-                  unoptimized
-                  style={{ imageRendering: '-webkit-optimize-contrast' } as React.CSSProperties}
-                />
-              </div>
+            <div className="hidden md:flex flex-col items-center">
+              {demoFlowSteps.map((step, index) => (
+                <div key={step.label} className="w-full flex flex-col items-center">
+                  <div className="w-full max-w-[461px]">
+                    <p className="text-cyan-200 font-semibold text-sm sm:text-base mb-1">
+                      {step.label}
+                    </p>
+                    <div className="relative z-20 rounded-lg shadow-xl border border-gray-200 overflow-hidden bg-white/95">
+                      <img
+                        src={step.src}
+                        alt={step.alt}
+                        className="w-full h-auto block"
+                        style={{ imageRendering: '-webkit-optimize-contrast' }}
+                      />
+                    </div>
+                  </div>
+
+                  {index < demoFlowSteps.length - 1 && (
+                    <div
+                      className={`relative z-10 w-full max-w-[461px] mt-[-44px] mb-[4px] translate-y-[24px] flex ${index % 2 === 0 ? 'justify-end mr-[-121px]' : 'justify-start ml-[-121px]'}`}
+                      aria-hidden="true"
+                    >
+                      <svg
+                        viewBox="0 0 64 64"
+                        className="w-20 h-20"
+                      >
+                        <defs>
+                          <marker
+                            id={`desktop-semicircle-arrow-${index}`}
+                            markerWidth="18"
+                            markerHeight="18"
+                            refX="5"
+                            refY="9"
+                            orient="auto"
+                            markerUnits="userSpaceOnUse"
+                          >
+                            <path d="M0,0 L0,18 L18,9 z" fill="#ffffff" />
+                          </marker>
+                        </defs>
+                        {index % 2 === 0 ? (
+                          <path
+                            d="M14 6 C48 12, 52 40, 36 52"
+                            fill="none"
+                            stroke="#ffffff"
+                            strokeWidth="5.75"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            markerEnd={`url(#desktop-semicircle-arrow-${index})`}
+                          />
+                        ) : (
+                          <path
+                            d="M50 6 C16 12, 12 40, 28 52"
+                            fill="none"
+                            stroke="#ffffff"
+                            strokeWidth="5.75"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            markerEnd={`url(#desktop-semicircle-arrow-${index})`}
+                          />
+                        )}
+                      </svg>
+                    </div>
+                  )}
+                </div>
+              ))}
+            </div>
+
+            <div className="md:hidden flex flex-col items-center">
+              {demoFlowSteps.map((step, index) => (
+                <div key={`${step.label}-mobile`} className="w-full flex flex-col items-center">
+                  <div className="w-full max-w-[191px]">
+                    <p className="text-cyan-200 font-semibold text-sm mb-1">
+                      {step.label}
+                    </p>
+                    <div className="relative z-20 rounded-lg shadow-xl border border-gray-200 overflow-hidden bg-white/95">
+                      <img
+                        src={step.src}
+                        alt={step.alt}
+                        className="w-full h-auto block"
+                        style={{ imageRendering: '-webkit-optimize-contrast' }}
+                      />
+                    </div>
+                  </div>
+
+                  {index < demoFlowSteps.length - 1 && (
+                    <div
+                      className={`relative z-10 w-full max-w-[191px] mt-[-30px] mb-[4px] translate-y-[18px] flex ${index % 2 === 0 ? 'justify-end mr-[-77px]' : 'justify-start ml-[-77px]'}`}
+                      aria-hidden="true"
+                    >
+                      <svg
+                        viewBox="0 0 64 64"
+                        className="w-14 h-14"
+                      >
+                        <defs>
+                          <marker
+                            id={`mobile-semicircle-arrow-${index}`}
+                            markerWidth="15"
+                            markerHeight="15"
+                            refX="4.5"
+                            refY="7.5"
+                            orient="auto"
+                            markerUnits="userSpaceOnUse"
+                          >
+                            <path d="M0,0 L0,15 L15,7.5 z" fill="#ffffff" />
+                          </marker>
+                        </defs>
+                        {index % 2 === 0 ? (
+                          <path
+                            d="M14 6 C48 12, 52 40, 36 52"
+                            fill="none"
+                            stroke="#ffffff"
+                            strokeWidth="5"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            markerEnd={`url(#mobile-semicircle-arrow-${index})`}
+                          />
+                        ) : (
+                          <path
+                            d="M50 6 C16 12, 12 40, 28 52"
+                            fill="none"
+                            stroke="#ffffff"
+                            strokeWidth="5"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            markerEnd={`url(#mobile-semicircle-arrow-${index})`}
+                          />
+                        )}
+                      </svg>
+                    </div>
+                  )}
+                </div>
+              ))}
             </div>
           </div>
         </div>
