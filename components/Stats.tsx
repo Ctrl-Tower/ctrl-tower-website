@@ -52,20 +52,19 @@ export default function Stats() {
         </h2>
         
         {/* Compliance Standards - same size squares as stats */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto compliance-logos">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-5 md:gap-6 max-w-[420px] sm:max-w-[540px] md:max-w-[720px] mx-auto justify-items-center compliance-logos">
           {/* SOC 2 - AICPA SOC logo */}
-          <a href="https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2" target="_blank" rel="noopener noreferrer" className="relative aspect-square rounded-2xl overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition backdrop-blur-sm hover:shadow-lg group block" style={{ backgroundColor: '#ffffff' }}>
+          <a href="https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2" target="_blank" rel="noopener noreferrer" className="relative w-full max-w-[180px] sm:max-w-[170px] md:max-w-[200px] aspect-square rounded-2xl overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition backdrop-blur-sm hover:shadow-lg group block" style={{ backgroundColor: '#ffffff' }}>
             <img
-              src="/soc2-logo.png"
+              src="/soc2-logo-clean.png"
               alt="AICPA SOC for Service Organizations"
               className="absolute inset-0 w-full h-full object-contain p-6"
               style={{ imageRendering: '-webkit-optimize-contrast' }}
             />
-            <div className="absolute bottom-6 right-3 w-14 h-9 bg-white" aria-hidden="true" />
           </a>
 
           {/* GDPR - Official logo */}
-          <a href="https://gdpr-info.eu/" target="_blank" rel="noopener noreferrer" className="relative aspect-square rounded-2xl overflow-hidden border border-yellow-400/30 hover:border-yellow-400/60 transition backdrop-blur-sm hover:shadow-lg group block" style={{ backgroundColor: '#ffffff' }}>
+          <a href="https://gdpr-info.eu/" target="_blank" rel="noopener noreferrer" className="relative w-full max-w-[180px] sm:max-w-[170px] md:max-w-[200px] aspect-square rounded-2xl overflow-hidden border border-yellow-400/30 hover:border-yellow-400/60 transition backdrop-blur-sm hover:shadow-lg group block" style={{ backgroundColor: '#ffffff' }}>
             <img
               src="/gdpr-logo.png"
               alt="GDPR - General Data Protection Regulation"
@@ -75,7 +74,7 @@ export default function Stats() {
           </a>
 
           {/* ISO 27001 - Official logo */}
-          <div className="relative aspect-square rounded-2xl overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition backdrop-blur-sm hover:shadow-lg group" style={{ backgroundColor: '#ffffff' }}>
+          <div className="relative w-full max-w-[180px] sm:max-w-[170px] md:max-w-[200px] aspect-square rounded-2xl overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition backdrop-blur-sm hover:shadow-lg group" style={{ backgroundColor: '#ffffff' }}>
             <div className="absolute inset-0 flex items-center justify-center p-1 pointer-events-none">
               <Image
                 src="/iso27001-logo.png"
@@ -92,7 +91,7 @@ export default function Stats() {
           </div>
 
           {/* NIST - Official logo */}
-          <div className="relative aspect-square rounded-2xl overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition backdrop-blur-sm hover:shadow-lg group" style={{ backgroundColor: '#ffffff' }}>
+          <div className="relative w-full max-w-[180px] sm:max-w-[170px] md:max-w-[200px] aspect-square rounded-2xl overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition backdrop-blur-sm hover:shadow-lg group" style={{ backgroundColor: '#ffffff' }}>
             <div className="absolute inset-0 flex items-center justify-center p-6 pointer-events-none">
               <Image
                 src="/nist-logo.png"
@@ -109,7 +108,7 @@ export default function Stats() {
           </div>
 
           {/* HIPAA - Official logo */}
-          <a href="https://www.hhs.gov/hipaa" target="_blank" rel="noopener noreferrer" className="relative aspect-square rounded-2xl overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition backdrop-blur-sm hover:shadow-lg group block" style={{ backgroundColor: '#ffffff' }}>
+          <a href="https://www.hhs.gov/hipaa" target="_blank" rel="noopener noreferrer" className="relative w-full max-w-[180px] sm:max-w-[170px] md:max-w-[200px] aspect-square rounded-2xl overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition backdrop-blur-sm hover:shadow-lg group block" style={{ backgroundColor: '#ffffff' }}>
             <img
               src="/hipaa-logo.png"
               alt="HIPAA - Health Insurance Portability and Accountability Act"
@@ -119,7 +118,7 @@ export default function Stats() {
           </a>
 
           {/* PCI DSS - Official logo */}
-          <a href="https://www.pcisecuritystandards.org/" target="_blank" rel="noopener noreferrer" className="relative aspect-square rounded-2xl overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition backdrop-blur-sm hover:shadow-lg group block" style={{ backgroundColor: '#ffffff' }}>
+          <a href="https://www.pcisecuritystandards.org/" target="_blank" rel="noopener noreferrer" className="relative w-full max-w-[180px] sm:max-w-[170px] md:max-w-[200px] aspect-square rounded-2xl overflow-hidden border border-blue-400/30 hover:border-blue-400/60 transition backdrop-blur-sm hover:shadow-lg group block" style={{ backgroundColor: '#ffffff' }}>
             <img
               src="/pci-dss-compliant.png"
               alt="PCI DSS Compliant"
