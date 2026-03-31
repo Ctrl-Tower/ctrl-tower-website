@@ -13,14 +13,11 @@ export default function Stats() {
       <div className="max-w-7xl mx-auto">
         {/* Dashboard Visualization */}
         <div id="features" className="mb-16 bg-gradient-to-br from-blue-950/40 to-blue-950/30 backdrop-blur-sm p-6 sm:p-8 rounded-xl shadow-lg scroll-mt-[48px] md:scroll-mt-[80px]">
-          <h3 className="text-2xl sm:text-3xl font-bold text-white mb-4 text-center">
+          <h3 className="text-3xl sm:text-4xl font-bold text-white mb-4 text-center">
             Understand your compliance status
           </h3>
-          <p className="text-white mb-6 text-center max-w-3xl mx-auto">
-            See how your systems, policies, and practices align with SOC 2, ISO 27001, HIPAA, and other frameworks in real time.
-          </p>
           <div className="rounded-lg overflow-hidden w-full min-w-0">
-            <div className="hidden md:flex flex-col items-center">
+            <div className="hidden md:flex flex-col items-center mt-4">
               {demoFlowSteps.map((step, index) => (
                 <div key={step.label} className="w-full flex flex-col items-center">
                   <div className="w-full max-w-[461px]">
@@ -37,14 +34,34 @@ export default function Stats() {
                     </div>
                   </div>
 
-                  {index < demoFlowSteps.length - 1 && (
+                  {index < demoFlowSteps.length && (
                     <div
-                      className={`relative z-10 w-full max-w-[461px] mt-[-44px] mb-[4px] translate-y-[24px] flex ${index % 2 === 0 ? 'justify-end mr-[-121px]' : 'justify-start ml-[-121px]'}`}
-                      aria-hidden="true"
+                      className={`relative z-10 w-full max-w-[461px] mt-[-44px] ${index === demoFlowSteps.length - 1 ? 'mb-16' : 'mb-[4px]'} translate-y-[24px] flex ${index % 2 === 0 ? 'justify-end mr-[-121px]' : 'justify-start ml-[-121px]'}`}
                     >
+                      {index === 0 && (
+                        <p className="absolute top-1/2 -translate-y-1/2 right-[-112px] lg:right-[-142px] xl:right-[-168px] text-center text-cyan-200 text-[11px] sm:text-xs font-medium w-[110px] lg:w-[130px] xl:w-[150px] leading-snug break-words">
+                          Ctrl Tower understands who you are and what you do, in depth
+                        </p>
+                      )}
+                      {index === 1 && (
+                        <p className="absolute top-1/2 -translate-y-1/2 left-[-112px] lg:left-[-142px] xl:left-[-168px] text-center text-cyan-200 text-[11px] sm:text-xs font-medium w-[110px] lg:w-[130px] xl:w-[150px] leading-snug break-words">
+                          Identifies risks that actually matter to you
+                        </p>
+                      )}
+                      {index === 2 && (
+                        <p className="absolute top-1/2 -translate-y-1/2 right-[-112px] lg:right-[-142px] xl:right-[-168px] text-center text-cyan-200 text-[11px] sm:text-xs font-medium w-[110px] lg:w-[130px] xl:w-[150px] leading-snug break-words">
+                          Designs controls that you can achieve
+                        </p>
+                      )}
+                      {index === 3 && (
+                        <p className="absolute top-1/2 -translate-y-1/2 left-[-112px] lg:left-[-142px] xl:left-[-168px] text-center text-cyan-200 text-[11px] sm:text-xs font-medium w-[110px] lg:w-[130px] xl:w-[160px] leading-snug break-words">
+                          Automatically executes tasks to make you secure and therefore compliant
+                        </p>
+                      )}
                       <svg
                         viewBox="0 0 64 64"
                         className="w-20 h-20"
+                        aria-hidden="true"
                       >
                         <defs>
                           <marker
@@ -87,7 +104,7 @@ export default function Stats() {
               ))}
             </div>
 
-            <div className="md:hidden flex flex-col items-center">
+            <div className="md:hidden flex flex-col items-center mt-4">
               {demoFlowSteps.map((step, index) => (
                 <div key={`${step.label}-mobile`} className="w-full flex flex-col items-center">
                   <div className="w-full max-w-[191px]">
@@ -104,14 +121,34 @@ export default function Stats() {
                     </div>
                   </div>
 
-                  {index < demoFlowSteps.length - 1 && (
+                  {index < demoFlowSteps.length && (
                     <div
-                      className={`relative z-10 w-full max-w-[191px] mt-[-30px] mb-[4px] translate-y-[18px] flex ${index % 2 === 0 ? 'justify-end mr-[-77px]' : 'justify-start ml-[-77px]'}`}
-                      aria-hidden="true"
+                      className={`relative z-10 w-full max-w-[191px] mt-[-30px] ${index === demoFlowSteps.length - 1 ? 'mb-12' : 'mb-[4px]'} translate-y-[18px] flex ${index % 2 === 0 ? 'justify-end mr-[-77px]' : 'justify-start ml-[-77px]'}`}
                     >
+                      {index === 0 && (
+                        <p className="absolute top-1/2 -translate-y-1/2 right-[-98px] text-center text-cyan-200 text-[10px] font-medium w-[82px] leading-snug break-words">
+                          Ctrl Tower understands who you are and what you do, in depth
+                        </p>
+                      )}
+                      {index === 1 && (
+                        <p className="absolute top-1/2 -translate-y-1/2 left-[-98px] text-center text-cyan-200 text-[10px] font-medium w-[82px] leading-snug break-words">
+                          Identifies risks that actually matter to you
+                        </p>
+                      )}
+                      {index === 2 && (
+                        <p className="absolute top-1/2 -translate-y-1/2 right-[-98px] text-center text-cyan-200 text-[10px] font-medium w-[82px] leading-snug break-words">
+                          Designs controls that you can achieve
+                        </p>
+                      )}
+                      {index === 3 && (
+                        <p className="absolute top-1/2 -translate-y-1/2 left-[-98px] text-center text-cyan-200 text-[10px] font-medium w-[96px] leading-snug break-words">
+                          Automatically executes tasks to make you secure and therefore compliant
+                        </p>
+                      )}
                       <svg
                         viewBox="0 0 64 64"
                         className="w-14 h-14"
+                        aria-hidden="true"
                       >
                         <defs>
                           <marker
