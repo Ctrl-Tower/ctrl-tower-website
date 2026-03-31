@@ -38,7 +38,7 @@ export default function Hero() {
               href="#about" 
               className="bg-gradient-to-r from-blue-500 to-cyan-500 text-white px-6 py-3 sm:px-8 sm:py-4 rounded-lg text-base sm:text-lg font-semibold hover:from-blue-600 hover:to-cyan-600 transition shadow-lg text-center"
             >
-              Our story
+              Compliance Standards
             </Link>
           </div>
         </div>

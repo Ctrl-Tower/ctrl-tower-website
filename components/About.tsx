@@ -31,7 +31,7 @@ export default function About() {
         </div>
 
         <div className="mt-16 text-center">
-          <h3 className="text-3xl font-bold text-white mb-8">Our Story</h3>
+          <h3 className="text-3xl font-bold text-white mb-8">Compliance Standards</h3>
           <div className="max-w-4xl mx-auto bg-gray-900/80 backdrop-blur-sm p-8 rounded-xl shadow-sm border border-gray-700/50">
             <p className="text-gray-300 leading-relaxed text-lg">
               Ctrl Tower started when our founders experienced firsthand how difficult and expensive compliance 
