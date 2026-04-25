@@ -1,20 +1,21 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import LenisProvider from "@/components/LenisProvider";
 
 export const metadata: Metadata = {
-  title: "Ctrl Tower - AI-Powered Compliance Automation",
-  description: "Automate cybersecurity compliance (SOC 2, ISO 27001, HIPAA) without the cost or manpower of a full security team.",
+  title: "Ctrl Tower — Certified in weeks. Compliant every day after.",
+  description:
+    "One platform for SOC 2, ISO 27001, GDPR, HIPAA, NIST, PCI DSS — evidence, controls, and continuous monitoring.",
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en" className="dark">
-      <body>{children}</body>
+      <body className="bg-ink text-white antialiased font-sans">
+        <LenisProvider>{children}</LenisProvider>
+      </body>
     </html>
   );
 }
-

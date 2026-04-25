@@ -1,50 +1,57 @@
+import Link from "next/link";
+import Container from "@/components/ui/Container";
+
 export default function Footer() {
   return (
-    <footer className="relative backdrop-blur-sm text-white py-12 px-4 sm:px-6 lg:px-8 z-10">
-      <div className="max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
-          <div>
-            <h3 className="text-2xl font-bold mb-4">Ctrl Tower</h3>
+    <footer className="relative border-t border-white/[0.06] pb-10 pt-24">
+      <Container>
+        <div className="grid grid-cols-2 gap-10 md:grid-cols-12">
+          <div className="col-span-2 md:col-span-5">
+            <Link href="/" className="inline-flex items-center gap-2.5">
+              <span className="text-base font-medium tracking-tight">Ctrl Tower</span>
+            </Link>
+            <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/50">
+              AI-native trust management for continuous compliance, control visibility, and
+              audit-ready operations.
+            </p>
           </div>
-          <div>
-            <h4 className="font-semibold mb-4">Company</h4>
-            <ul className="space-y-2 text-white">
-              <li><a href="/#solutions" className="hover:text-blue-300 transition">Solutions</a></li>
-              <li><a href="/#pricing" className="hover:text-blue-300 transition">Pricing</a></li>
-              <li><a href="/#faq" className="hover:text-blue-300 transition">FAQ</a></li>
+
+          <div className="md:col-span-3">
+            <h4 className="mb-4 text-eyebrow uppercase text-white/40">Product</h4>
+            <ul className="space-y-2.5 text-sm">
+              <li><a href="/#platform" className="text-white/70 transition hover:text-white">Platform</a></li>
+              <li><a href="/#frameworks" className="text-white/70 transition hover:text-white">Frameworks</a></li>
+              <li><a href="/#use-cases" className="text-white/70 transition hover:text-white">Use Cases</a></li>
+              <li><a href="/#faq" className="text-white/70 transition hover:text-white">FAQ</a></li>
             </ul>
           </div>
-          <div>
-            <h4 className="font-semibold mb-4">Legal</h4>
-            <ul className="space-y-2 text-white">
-              <li><a href="/terms-of-service" className="hover:text-blue-300 transition">Terms of service</a></li>
-              <li><a href="/privacy-policy" className="hover:text-blue-300 transition">Privacy Policy</a></li>
+
+          <div className="md:col-span-2">
+            <h4 className="mb-4 text-eyebrow uppercase text-white/40">Legal</h4>
+            <ul className="space-y-2.5 text-sm">
+              <li><a href="/terms-of-service" className="text-white/70 transition hover:text-white">Terms</a></li>
+              <li><a href="/privacy-policy" className="text-white/70 transition hover:text-white">Privacy</a></li>
             </ul>
           </div>
-          <div>
-            <h4 className="font-semibold mb-4">Contact</h4>
-            <ul className="space-y-2 text-white">
-              <li><a href="/contact" className="hover:text-blue-300 transition">Book a demo</a></li>
+
+          <div className="md:col-span-2">
+            <h4 className="mb-4 text-eyebrow uppercase text-white/40">Connect</h4>
+            <ul className="space-y-2.5 text-sm">
+              <li><a href="mailto:contact@ctrltower.org" className="text-white/70 transition hover:text-white">contact@ctrltower.org</a></li>
+              <li>
+                <a href="https://www.linkedin.com/company/ctrl-tower" target="_blank" rel="noopener noreferrer" className="text-white/70 transition hover:text-white">LinkedIn</a>
+              </li>
+              <li>
+                <a href="https://linktr.ee/ctrltower" target="_blank" rel="noopener noreferrer" className="text-white/70 transition hover:text-white">Linktree</a>
+              </li>
             </ul>
           </div>
         </div>
-        <div className="pt-8 flex flex-col md:flex-row items-center justify-between text-white gap-4">
-          <div className="text-sm">© 2025 Ctrl Tower</div>
-          <div className="flex items-center gap-6">
-            <a href="https://www.linkedin.com/company/ctrl-tower" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="hover:text-blue-400 transition">
-              <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm15.5 11.268h-3v-5.604c0-1.337-.025-3.063-1.868-3.063-1.868 0-2.154 1.459-2.154 2.967v5.7h-3v-10h2.881v1.367h.041c.401-.761 1.379-1.563 2.841-1.563 3.039 0 3.6 2.001 3.6 4.601v5.595z"/></svg>
-            </a>
-            <a href="mailto:contact@ctrltower.org" aria-label="Email" className="hover:text-blue-400 transition">
-              <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13.065l-11.985-8.065h23.97l-11.985 8.065zm-12-7.065v14h24v-14l-12 8.065-12-8.065z"/></svg>
-            </a>
-            <a href="https://linktr.ee/ctrltower" target="_blank" rel="noopener noreferrer" aria-label="Linktree" className="hover:text-blue-400 transition">
-              <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="2" fill="none"/><circle cx="12" cy="8" r="1.5" fill="currentColor"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><circle cx="12" cy="16" r="1.5" fill="currentColor"/></svg>
-            </a>
-          </div>
+        <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-white/[0.06] pt-6 text-xs text-white/40 md:mt-16 md:flex-row">
+          <div>© {new Date().getFullYear()} Ctrl Tower</div>
+          <div>Built for continuous trust operations.</div>
         </div>
-      </div>
+      </Container>
     </footer>
   );
 }
-
-

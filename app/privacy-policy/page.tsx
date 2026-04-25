@@ -1,6 +1,5 @@
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import ParticleBackground from '@/components/ParticleBackground';
 
 export const metadata = {
   title: 'Privacy Policy - Ctrl Tower',
@@ -9,8 +8,7 @@ export const metadata = {
 
 export default function PrivacyPolicy() {
   return (
-    <main className="min-h-screen relative bg-gradient-to-b from-blue-950 via-blue-900 to-blue-950">
-      <ParticleBackground />
+    <main className="min-h-screen relative bg-ink">
       <Navbar />
       <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-4xl mx-auto relative z-10 text-white">

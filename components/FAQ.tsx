@@ -1,78 +1,104 @@
-'use client';
+"use client";
 
-import { useState } from 'react';
+import { useState } from "react";
+import { AnimatePresence, motion } from "framer-motion";
+import Container from "@/components/ui/Container";
+import Eyebrow from "@/components/ui/Eyebrow";
+import { cn } from "@/lib/cn";
 
 const faqs = [
   {
-    question: 'How does Ctrl Tower reduce hallucinations?',
-    answer: 'We use RAG (Retrieval Augmented Generation) grounded in real SOC 2 documentation and verified control databases. The model never answers ungrounded. All outputs cite supporting sources.',
+    q: "How does Ctrl Tower handle sensitive data and evidence?",
+    a: "The platform story is built around controlled evidence lineage, ownership, and audit history. The homepage now emphasizes a bounded operating layer for security and GRC teams instead of vague automation claims.",
   },
   {
-    question: 'Does it actually modify my cloud setup?',
-    answer: 'Only with explicit human approval. Our default "read-only" mode or "interactive" mode only suggests fixes and awaits manual confirmation.',
+    q: "Does it modify infrastructure automatically?",
+    a: "No silent mutation is implied. Recommended actions are approval-bound so operators review changes in context before anything is applied.",
   },
   {
-    question: 'Is my data safe?',
-    answer: 'Yes, the entire agent runs within your internal environment. No customer data is sent to our servers.',
+    q: "Which frameworks does it support?",
+    a: "The homepage consistently positions Ctrl Tower around shared control operations across SOC 2, ISO 27001, GDPR, HIPAA, NIST, and PCI DSS, with one evidence and mapping model spanning those obligations.",
   },
   {
-    question: 'Can it generate full audit evidence?',
-    answer: 'Yes, it collects screenshots, logs, or config files as evidence and packages them into auditor ready reports.',
+    q: "Does Ctrl Tower replace auditors?",
+    a: "No. Ctrl Tower is presented as the operating system that makes auditors easier to work with by preserving lineage, approvals, and evidence quality. Certification remains a separate third-party process.",
   },
   {
-    question: 'How is this different from other compliance automation platforms?',
-    answer: 'They identify what\'s wrong. Ctrl Tower identifies, recommends, and helps fix it while maintaining traceability and human oversight.',
+    q: "How is this different from audit-prep or checklist tooling?",
+    a: "Audit-prep tools are typically optimized for collection and export at the end of the cycle. Ctrl Tower is positioned as a continuous control plane for evidence, mapping, monitoring, remediation, and export from the same record.",
   },
   {
-    question: 'Do I still need an auditor?',
-    answer: 'Yes, Ctrl Tower helps prepare everything for auditor sign off, but does not replace third party certification.',
+    q: "What integrations should buyers expect?",
+    a: "The homepage now sets expectations around the systems where evidence and ownership already live: cloud, identity, docs, ticketing, and workflow tools, without overclaiming unsupported connectors.",
   },
 ];
 
-export default function FAQ() {
-  const [openIndex, setOpenIndex] = useState<number | null>(null);
-
+function PlusIcon({ open }: { open: boolean }) {
   return (
-    <section id="faq" className="py-20 px-4 sm:px-6 lg:px-8 relative z-10">
-      <div className="max-w-4xl mx-auto">
-        <h2 className="text-4xl sm:text-5xl font-bold text-center text-white mb-12">
-          Frequently asked questions
-        </h2>
-
-        <div className="space-y-4">
-          {faqs.map((faq, index) => (
-            <div
-              key={index}
-              className="bg-blue-950/20 backdrop-blur-sm rounded-lg overflow-hidden hover:shadow-lg transition"
-            >
-              <button
-                className="w-full px-6 py-4 text-left flex justify-between items-center hover:bg-blue-950/20 transition"
-                onClick={() => setOpenIndex(openIndex === index ? null : index)}
-              >
-                <span className="font-semibold text-white">
-                  {faq.question}
-                </span>
-                <svg
-                  className={`w-5 h-5 text-blue-400 transition-transform ${
-                    openIndex === index ? 'rotate-180' : ''
-                  }`}
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                </svg>
-              </button>
-              {openIndex === index && (
-                <div className="px-6 py-4 bg-gradient-to-br from-blue-950/20 to-blue-950/30 text-white">
-                  {faq.answer}
-                </div>
-              )}
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
+    <span className="relative inline-flex h-5 w-5 items-center justify-center">
+      <span className="absolute h-px w-3.5 bg-white/70 transition-transform duration-300" />
+      <span
+        className={cn(
+          "absolute h-px w-3.5 bg-white/70 transition-transform duration-300",
+          open ? "rotate-0" : "rotate-90"
+        )}
+      />
+    </span>
   );
 }
 
+export default function FAQ() {
+  const [openIdx, setOpenIdx] = useState<number | null>(0);
+
+  return (
+    <section id="faq" className="relative py-section">
+      <Container size="narrow" className="!max-w-3xl">
+        <div className="mb-14">
+          <Eyebrow>FAQ</Eyebrow>
+          <h2 className="mt-5 text-display-lg text-balance">
+            Questions, <span className="font-serif italic font-normal grad-text">answered.</span>
+          </h2>
+        </div>
+
+        <div className="border-t border-white/[0.08]">
+          {faqs.map((f, i) => {
+            const open = openIdx === i;
+            return (
+              <div key={f.q} className="border-b border-white/[0.08]">
+                <button
+                  className="flex w-full items-center justify-between gap-6 py-6 text-left"
+                  onClick={() => setOpenIdx(open ? null : i)}
+                  aria-expanded={open}
+                >
+                  <span
+                    className={cn(
+                      "text-base font-medium tracking-tight transition-colors md:text-lg",
+                      open ? "text-white" : "text-white/85 hover:text-white"
+                    )}
+                  >
+                    {f.q}
+                  </span>
+                  <PlusIcon open={open} />
+                </button>
+                <AnimatePresence initial={false}>
+                  {open && (
+                    <motion.div
+                      key="content"
+                      initial={{ height: 0, opacity: 0 }}
+                      animate={{ height: "auto", opacity: 1 }}
+                      exit={{ height: 0, opacity: 0 }}
+                      transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
+                      className="overflow-hidden"
+                    >
+                      <p className="pb-6 pr-10 leading-relaxed text-white/65">{f.a}</p>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+            );
+          })}
+        </div>
+      </Container>
+    </section>
+  );
+}

@@ -1,51 +1,156 @@
-'use client';
+"use client";
 
-import Cal from '@calcom/embed-react';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
-import ParticleBackground from '@/components/ParticleBackground';
+import { useEffect, useState } from "react";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
 
 export default function Contact() {
+  const [email, setEmail] = useState("");
+  const [company, setCompany] = useState("");
+  const [teamSize, setTeamSize] = useState("");
+  const [frameworks, setFrameworks] = useState("");
+  const [notes, setNotes] = useState("");
+  const [website, setWebsite] = useState("");
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    setEmail(params.get("email") ?? "");
+  }, []);
+
   return (
-    <main className="min-h-screen relative bg-gradient-to-b from-blue-950 via-blue-900 to-blue-950">
-      <ParticleBackground />
+    <main className="min-h-screen relative bg-ink">
+      <div className="pointer-events-none fixed inset-0 -z-10 bg-grad-radial-accent opacity-30" />
       <Navbar />
       <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="text-center mb-16">
-            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-6">
-              Get in touch
+            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-semibold text-white mb-6">
+              Request a demo
             </h1>
             <p className="text-xl sm:text-2xl text-white max-w-3xl mx-auto leading-relaxed">
-              {/* iPhone: continuous text */}
-              <span className="block sm:hidden">Talk to our team about how Ctrl Tower can help your business stay compliant, secure, and audit-ready.</span>
-              {/* Desktop: original format with line break */}
-              <span className="hidden sm:block">
-                Talk to our team about how Ctrl Tower can help your business<br />
-                stay compliant, secure, and audit-ready.
-              </span>
+              Tell us about your company and what you need. We&apos;ll route the request to
+              your inbox workflow instead of sending people into a scheduling widget.
             </p>
           </div>
 
-          <div className="max-w-6xl mx-auto ">
-            <Cal 
-              calLink="alecswang/30min" 
-              config={{ 
-                theme: "dark",
-                layout: "month_view"
-              }}
-              style={{ width: '100%', height: '700px' }}
-            />
+          <form
+            action="https://formsubmit.co/contact@ctrltower.org"
+            method="POST"
+            className="max-w-4xl mx-auto border border-white/[0.08] bg-white/[0.02] p-6 sm:p-8"
+          >
+            <input type="hidden" name="_subject" value="New Ctrl Tower demo request" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_next" value="http://127.0.0.1:3000/contact?submitted=1" />
 
-            <div className="mt-12 text-center">
+            <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+              <div className="md:col-span-2">
+                <label className="mb-2 block text-xs uppercase tracking-[0.18em] text-white/45">
+                  Work email
+                </label>
+                <input
+                  type="email"
+                  name="email"
+                  value={email}
+                  onChange={(event) => setEmail(event.target.value)}
+                  className="h-12 w-full border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
+                  placeholder="you@company.com"
+                />
+              </div>
+
+              <div>
+                <label className="mb-2 block text-xs uppercase tracking-[0.18em] text-white/45">
+                  Company
+                </label>
+                <input
+                  type="text"
+                  name="company"
+                  value={company}
+                  onChange={(event) => setCompany(event.target.value)}
+                  className="h-12 w-full border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
+                  placeholder="Company name"
+                />
+              </div>
+
+              <div>
+                <label className="mb-2 block text-xs uppercase tracking-[0.18em] text-white/45">
+                  Team size
+                </label>
+                <input
+                  type="text"
+                  name="team_size"
+                  value={teamSize}
+                  onChange={(event) => setTeamSize(event.target.value)}
+                  className="h-12 w-full border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
+                  placeholder="e.g. 50-200"
+                />
+              </div>
+
+              <div className="md:col-span-2">
+                <label className="mb-2 block text-xs uppercase tracking-[0.18em] text-white/45">
+                  Website
+                </label>
+                <input
+                  type="text"
+                  name="website"
+                  value={website}
+                  onChange={(event) => setWebsite(event.target.value)}
+                  className="h-12 w-full border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
+                  placeholder="company.com"
+                />
+              </div>
+
+              <div className="md:col-span-2">
+                <label className="mb-2 block text-xs uppercase tracking-[0.18em] text-white/45">
+                  Frameworks
+                </label>
+                <input
+                  type="text"
+                  name="frameworks"
+                  value={frameworks}
+                  onChange={(event) => setFrameworks(event.target.value)}
+                  className="h-12 w-full border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
+                  placeholder="SOC 2, ISO 27001, HIPAA, GDPR, PCI DSS..."
+                />
+              </div>
+
+              <div className="md:col-span-2">
+                <label className="mb-2 block text-xs uppercase tracking-[0.18em] text-white/45">
+                  What are you trying to solve?
+                </label>
+                <textarea
+                  name="notes"
+                  value={notes}
+                  onChange={(event) => setNotes(event.target.value)}
+                  rows={5}
+                  className="w-full border border-white/10 bg-transparent px-4 py-3 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
+                  placeholder="Tell us about your compliance goals, current stack, or timeline."
+                />
+              </div>
+            </div>
+
+            <div className="mt-6 flex flex-col items-start justify-between gap-4 border-t border-white/[0.08] pt-6 md:flex-row md:items-center">
+              <p className="max-w-2xl text-sm leading-relaxed text-white/55">
+                Submit this form and the request will be forwarded to your inbox at
+                contact@ctrltower.org.
+              </p>
+              <button
+                type="submit"
+                className="inline-flex h-12 items-center justify-center border border-white bg-white px-5 text-[14px] font-medium text-ink transition-all hover:border-accent1 hover:bg-accent1"
+              >
+                Request a demo
+              </button>
+            </div>
+          </form>
+
+          <div className="mt-12 text-center">
               <p className="text-white mb-4">
-                Or contact us directly at{' '}
-                <a href="mailto:contact@ctrltower.org" className="text-black hover:underline font-medium">
+                Or contact us directly at{" "}
+              <a href="mailto:contact@ctrltower.org" className="font-medium text-white hover:underline">
                   contact@ctrltower.org
                 </a>
               </p>
-            </div>
           </div>
         </div>
       </section>
@@ -53,4 +158,3 @@ export default function Contact() {
     </main>
   );
 }
-

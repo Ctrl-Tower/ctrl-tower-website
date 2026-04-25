@@ -1,22 +1,23 @@
-import Navbar from '@/components/Navbar';
-import Hero from '@/components/Hero';
-import Stats from '@/components/Stats';
-import Features from '@/components/Features';
-import FAQ from '@/components/FAQ';
-import Footer from '@/components/Footer';
-import ParticleBackground from '@/components/ParticleBackground';
+import Navbar from "@/components/Navbar";
+import Hero from "@/components/Hero";
+import HowItWorks from "@/components/HowItWorks";
+import Frameworks from "@/components/Frameworks";
+import UseCases from "@/components/UseCases";
+import FAQ from "@/components/FAQ";
+import CTABand from "@/components/CTABand";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
-    <main className="min-h-screen relative bg-gradient-to-b from-blue-950 via-blue-900 to-blue-950">
-      <ParticleBackground />
+    <main className="relative min-h-screen bg-ink text-white">
       <Navbar />
       <Hero />
-      <Stats />
-      <Features />
+      <HowItWorks />
+      <Frameworks />
+      <UseCases />
       <FAQ />
+      <CTABand />
       <Footer />
     </main>
   );
 }
-
