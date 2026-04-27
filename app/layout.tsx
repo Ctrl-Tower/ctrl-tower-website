@@ -2,10 +2,37 @@ import type { Metadata } from "next";
 import "./globals.css";
 import LenisProvider from "@/components/LenisProvider";
 
+const siteTitle = "Ctrl Tower | The operating system for AI-era risk management";
+const siteDescription =
+  "One platform for SOC 2, ISO 27001, GDPR, HIPAA, NIST, PCI DSS — evidence, controls, and continuous monitoring.";
+
 export const metadata: Metadata = {
-  title: "Ctrl Tower — Certified in weeks. Compliant every day after.",
-  description:
-    "One platform for SOC 2, ISO 27001, GDPR, HIPAA, NIST, PCI DSS — evidence, controls, and continuous monitoring.",
+  metadataBase: new URL("https://ctrltower.org"),
+  title: siteTitle,
+  description: siteDescription,
+  icons: {
+    icon: "/ctrl-tower-logo-without-text.png",
+    shortcut: "/ctrl-tower-logo-without-text.png",
+    apple: "/ctrl-tower-logo-without-text.png",
+  },
+  openGraph: {
+    title: siteTitle,
+    description: siteDescription,
+    images: [
+      {
+        url: "/preview.png",
+        width: 2010,
+        height: 1632,
+        alt: siteTitle,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteTitle,
+    description: siteDescription,
+    images: ["/preview.png"],
+  },
 };
 
 export default function RootLayout({
