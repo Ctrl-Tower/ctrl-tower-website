@@ -12,11 +12,52 @@ export default function Contact() {
   const [frameworks, setFrameworks] = useState("");
   const [notes, setNotes] = useState("");
   const [website, setWebsite] = useState("");
+  const [submitStatus, setSubmitStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     setEmail(params.get("email") ?? "");
   }, []);
+
+  async function handleDemoRequest(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    setSubmitStatus("submitting");
+
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/support@ctrltower.org", {
+        method: "POST",
+        headers: {
+          Accept: "application/json",
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          _subject: "New Ctrl Tower demo request",
+          _captcha: "false",
+          _template: "table",
+          _url: window.location.href.split("?")[0],
+          email,
+          company,
+          team_size: teamSize,
+          website,
+          frameworks,
+          notes,
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error("Unable to submit demo request");
+      }
+
+      setSubmitStatus("success");
+      setCompany("");
+      setTeamSize("");
+      setFrameworks("");
+      setNotes("");
+      setWebsite("");
+    } catch {
+      setSubmitStatus("error");
+    }
+  }
 
   return (
     <main className="min-h-screen relative bg-ink">
@@ -35,15 +76,9 @@ export default function Contact() {
           </div>
 
           <form
-            action="https://formsubmit.co/support@ctrltower.org"
-            method="POST"
+            onSubmit={handleDemoRequest}
             className="max-w-4xl mx-auto border border-white/[0.08] bg-white/[0.02] p-6 sm:p-8"
           >
-            <input type="hidden" name="_subject" value="New Ctrl Tower demo request" />
-            <input type="hidden" name="_captcha" value="false" />
-            <input type="hidden" name="_template" value="table" />
-            <input type="hidden" name="_next" value="https://ctrltower.org/contact?submitted=1" />
-
             <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
               <div className="md:col-span-2">
                 <label className="mb-2 block text-xs uppercase tracking-[0.18em] text-white/45">
@@ -138,11 +173,24 @@ export default function Contact() {
             <div className="mt-6 flex justify-center border-t border-white/[0.08] pt-6">
               <button
                 type="submit"
+                disabled={submitStatus === "submitting"}
                 className="inline-flex h-14 items-center justify-center border border-white bg-white px-8 text-[14px] font-medium text-ink transition-all hover:border-accent1 hover:bg-accent1"
               >
-                Request a demo
+                {submitStatus === "submitting" ? "Submitting..." : "Request a demo"}
               </button>
             </div>
+
+            {submitStatus === "success" && (
+              <p className="mt-5 border border-accent1/25 bg-accent1/10 px-4 py-3 text-center text-sm text-white">
+                Thanks. Your demo request was submitted, and we&apos;ll follow up soon.
+              </p>
+            )}
+
+            {submitStatus === "error" && (
+              <p className="mt-5 border border-red-400/25 bg-red-400/10 px-4 py-3 text-center text-sm text-white">
+                Something went wrong. Please email support@ctrltower.org and we&apos;ll get back to you.
+              </p>
+            )}
           </form>
 
           <div className="mt-12 text-center">
