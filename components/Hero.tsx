@@ -128,11 +128,11 @@ export default function Hero() {
                 placeholder="Work email"
                 value={email}
                 onChange={(event) => setEmail(event.target.value)}
-                className="h-12 flex-1 border border-white/10 bg-white/[0.02] px-4 text-[14px] text-white outline-none transition-colors placeholder:text-white/34 focus:border-white/25"
+                className="h-14 min-h-[56px] flex-1 appearance-none border border-white/10 bg-white/[0.02] px-4 text-[14px] text-white outline-none transition-colors placeholder:text-white/34 focus:border-white/25"
               />
               <button
                 type="submit"
-                className="inline-flex h-12 items-center justify-center border border-white bg-white px-5 text-[14px] font-medium text-ink transition-all hover:border-accent1 hover:bg-accent1"
+                className="inline-flex h-14 items-center justify-center border border-white bg-white px-5 text-[14px] font-medium text-ink transition-all hover:border-accent1 hover:bg-accent1"
               >
                 Get started
               </button>
@@ -146,7 +146,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.28, duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-            className="relative pt-12 lg:pt-0 lg:-mr-[18vw] xl:-mr-[26vw]"
+            className="relative hidden pt-12 lg:block lg:pt-0 lg:-mr-[18vw] xl:-mr-[26vw]"
           >
             <div className="pointer-events-none absolute -inset-16 bg-[radial-gradient(ellipse_at_50%_40%,rgba(142,227,255,0.12),rgba(78,122,255,0.06)_38%,transparent_70%)] blur-3xl" />
             <div className="pointer-events-none absolute -inset-px rounded-[2px] bg-[linear-gradient(135deg,rgba(142,227,255,0.25),transparent_35%,transparent_65%,rgba(78,122,255,0.18))] opacity-60" />

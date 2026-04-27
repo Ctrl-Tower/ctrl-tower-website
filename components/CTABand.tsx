@@ -52,11 +52,11 @@ export default function CTABand() {
                 placeholder="Work email"
                 value={email}
                 onChange={(event) => setEmail(event.target.value)}
-                className="h-12 flex-1 border border-white/10 bg-white/[0.02] px-4 text-[14px] text-white outline-none transition-colors placeholder:text-white/34 focus:border-white/25"
+                className="h-14 min-h-[56px] flex-1 appearance-none border border-white/10 bg-white/[0.02] px-4 text-[14px] text-white outline-none transition-colors placeholder:text-white/34 focus:border-white/25"
               />
               <button
                 type="submit"
-                className="inline-flex h-12 items-center justify-center border border-white bg-white px-5 text-[14px] font-medium text-ink transition-all hover:border-accent1 hover:bg-accent1"
+                className="inline-flex h-14 items-center justify-center border border-white bg-white px-5 text-[14px] font-medium text-ink transition-all hover:border-accent1 hover:bg-accent1"
               >
                 Get started
               </button>

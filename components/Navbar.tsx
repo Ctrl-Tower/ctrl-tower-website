@@ -11,8 +11,6 @@ import { cn } from "@/lib/cn";
 const links = [
   { label: "Platform", href: "/#platform" },
   { label: "Frameworks", href: "/#frameworks" },
-  { label: "Use Cases", href: "/#use-cases" },
-  { label: "FAQ", href: "/#faq" },
 ];
 
 export default function Navbar() {

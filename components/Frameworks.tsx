@@ -22,12 +22,16 @@ export default function Frameworks() {
   return (
     <section id="frameworks" className="relative py-20 md:py-28">
       <Container>
-        <h2 className="mb-14 max-w-3xl text-[clamp(2rem,3.8vw,3.8rem)] font-medium leading-[1.05] tracking-[-0.04em] text-white">
+        <h2 className="mb-4 max-w-3xl text-display-xl font-medium leading-[1.05] tracking-[-0.04em] text-white">
           When risks are managed,{" "}
           <span className="font-serif italic font-normal grad-text">compliance follows.</span>
         </h2>
+        <p className="mb-14 max-w-xl text-base leading-relaxed text-white/55">
+          Rooted in proven standards so compliance is built in.
+        </p>
 
-        <div className="flex items-center gap-3">
+        {/* Desktop: all in one flex row */}
+        <div className="hidden lg:flex items-center gap-3">
           {frameworks.map((f) => (
             <div key={f.id} className="relative aspect-square flex-1 min-w-0">
               <Image
@@ -41,6 +45,27 @@ export default function Frameworks() {
             </div>
           ))}
           <div className="flex aspect-square flex-1 min-w-0 items-center justify-center rounded-full border border-white/10 bg-white/[0.06]">
+            <span className="text-[10px] font-semibold uppercase tracking-[0.1em] text-white/35">
+              +more
+            </span>
+          </div>
+        </div>
+
+        {/* Mobile: 4-per-row grid, show first 7 + more */}
+        <div className="grid grid-cols-4 gap-3 lg:hidden">
+          {frameworks.slice(0, 7).map((f) => (
+            <div key={f.id} className="relative aspect-square w-full">
+              <Image
+                src={f.badge}
+                alt={f.name}
+                fill
+                sizes="25vw"
+                className="object-contain"
+                unoptimized
+              />
+            </div>
+          ))}
+          <div className="flex aspect-square w-full items-center justify-center rounded-full border border-white/10 bg-white/[0.06]">
             <span className="text-[10px] font-semibold uppercase tracking-[0.1em] text-white/35">
               +more
             </span>

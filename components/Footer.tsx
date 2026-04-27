@@ -20,8 +20,6 @@ export default function Footer() {
             <ul className="space-y-2.5 text-sm">
               <li><a href="/#platform" className="text-white/70 transition hover:text-white">Platform</a></li>
               <li><a href="/#frameworks" className="text-white/70 transition hover:text-white">Frameworks</a></li>
-              <li><a href="/#use-cases" className="text-white/70 transition hover:text-white">Use Cases</a></li>
-              <li><a href="/#faq" className="text-white/70 transition hover:text-white">FAQ</a></li>
             </ul>
           </div>
 

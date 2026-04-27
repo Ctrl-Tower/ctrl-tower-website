@@ -42,7 +42,7 @@ export default function Contact() {
             <input type="hidden" name="_subject" value="New Ctrl Tower demo request" />
             <input type="hidden" name="_captcha" value="false" />
             <input type="hidden" name="_template" value="table" />
-            <input type="hidden" name="_next" value="http://127.0.0.1:3000/contact?submitted=1" />
+            <input type="hidden" name="_next" value="https://ctrltower.org/contact?submitted=1" />
 
             <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
               <div className="md:col-span-2">
@@ -54,7 +54,7 @@ export default function Contact() {
                   name="email"
                   value={email}
                   onChange={(event) => setEmail(event.target.value)}
-                  className="h-12 w-full border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
+                  className="h-14 min-h-[56px] w-full appearance-none border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
                   placeholder="you@company.com"
                 />
               </div>
@@ -68,7 +68,7 @@ export default function Contact() {
                   name="company"
                   value={company}
                   onChange={(event) => setCompany(event.target.value)}
-                  className="h-12 w-full border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
+                  className="h-14 min-h-[56px] w-full appearance-none border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
                   placeholder="Company name"
                 />
               </div>
@@ -77,14 +77,19 @@ export default function Contact() {
                 <label className="mb-2 block text-xs uppercase tracking-[0.18em] text-white/45">
                   Team size
                 </label>
-                <input
-                  type="text"
+                <select
                   name="team_size"
                   value={teamSize}
                   onChange={(event) => setTeamSize(event.target.value)}
-                  className="h-12 w-full border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
-                  placeholder="e.g. 50-200"
-                />
+                  className="h-14 min-h-[56px] w-full appearance-none border border-white/10 bg-ink px-4 text-white outline-none transition-colors focus:border-white/25"
+                >
+                  <option value="" disabled>Select range</option>
+                  <option value="1–10">1–10</option>
+                  <option value="11–50">11–50</option>
+                  <option value="51–200">51–200</option>
+                  <option value="201–1,000">201–1,000</option>
+                  <option value="1,000+">1,000+</option>
+                </select>
               </div>
 
               <div className="md:col-span-2">
@@ -96,7 +101,7 @@ export default function Contact() {
                   name="website"
                   value={website}
                   onChange={(event) => setWebsite(event.target.value)}
-                  className="h-12 w-full border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
+                  className="h-14 min-h-[56px] w-full appearance-none border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
                   placeholder="company.com"
                 />
               </div>
@@ -110,7 +115,7 @@ export default function Contact() {
                   name="frameworks"
                   value={frameworks}
                   onChange={(event) => setFrameworks(event.target.value)}
-                  className="h-12 w-full border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
+                  className="h-14 min-h-[56px] w-full appearance-none border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
                   placeholder="SOC 2, ISO 27001, HIPAA, GDPR, PCI DSS..."
                 />
               </div>
@@ -130,14 +135,10 @@ export default function Contact() {
               </div>
             </div>
 
-            <div className="mt-6 flex flex-col items-start justify-between gap-4 border-t border-white/[0.08] pt-6 md:flex-row md:items-center">
-              <p className="max-w-2xl text-sm leading-relaxed text-white/55">
-                Submit this form and the request will be forwarded to your inbox at
-                support@ctrltower.org.
-              </p>
+            <div className="mt-6 flex justify-center border-t border-white/[0.08] pt-6">
               <button
                 type="submit"
-                className="inline-flex h-12 items-center justify-center border border-white bg-white px-5 text-[14px] font-medium text-ink transition-all hover:border-accent1 hover:bg-accent1"
+                className="inline-flex h-14 items-center justify-center border border-white bg-white px-8 text-[14px] font-medium text-ink transition-all hover:border-accent1 hover:bg-accent1"
               >
                 Request a demo
               </button>
