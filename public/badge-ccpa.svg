@@ -1,0 +1,6 @@
+<svg width="254" height="254" viewBox="0 0 254 254" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="127" cy="127" r="127" fill="#4E7AFF"/>
+  <text x="127" y="144.3" text-anchor="middle" fill="white" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="48">CCPA</text>
+  <path d="M47 65 Q70 55 93 65 Q116 75 139 65 Q162 55 207 65" stroke="#F8F4F3" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M47 189 Q70 199 93 189 Q116 179 139 189 Q162 199 207 189" stroke="#F8F4F3" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

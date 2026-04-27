@@ -83,7 +83,7 @@ export default function PrivacyPolicy() {
               <span className="text-2xl font-bold text-blue-400 min-w-[2.5rem] flex-shrink-0 flex items-center justify-center">7.</span>
               <div>
                 <h2 className="text-2xl font-semibold mb-2">Your Rights and Choices</h2>
-                <p>Depending on your location, you may have rights to access or request a copy of your personal data, correct inaccurate information, delete your data ("right to be forgotten"), restrict or object to certain processing, and withdraw consent for marketing communications. You can exercise these rights by contacting us at <a href="mailto:contact@ctrltower.org" className="text-blue-400 underline">contact@ctrltower.org</a>. We may verify your identity before processing such requests.</p>
+                <p>Depending on your location, you may have rights to access or request a copy of your personal data, correct inaccurate information, delete your data ("right to be forgotten"), restrict or object to certain processing, and withdraw consent for marketing communications. You can exercise these rights by contacting us at <a href="mailto:support@ctrltower.org" className="text-blue-400 underline">support@ctrltower.org</a>. We may verify your identity before processing such requests.</p>
               </div>
             </li>
             <li className="flex items-start gap-4 mb-2">
@@ -111,7 +111,7 @@ export default function PrivacyPolicy() {
               <span className="text-2xl font-bold text-blue-400 min-w-[2.5rem] flex-shrink-0 flex items-center justify-center">11.</span>
               <div>
                 <h2 className="text-2xl font-semibold mb-2">Contact Us</h2>
-                <p>For questions or requests related to privacy, contact us at: <a href="mailto:contact@ctrltower.org" className="text-blue-400 underline">contact@ctrltower.org</a></p>
+                <p>For questions or requests related to privacy, contact us at: <a href="mailto:support@ctrltower.org" className="text-blue-400 underline">support@ctrltower.org</a></p>
               </div>
             </li>
           </ol>

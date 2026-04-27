@@ -16,14 +16,6 @@ import Container from "@/components/ui/Container";
 //   loading: () => null,
 // });
 
-const trust = [
-  { src: "/soc2-logo-clean.png", alt: "SOC 2" },
-  { src: "/iso27001-logo.png", alt: "ISO 27001" },
-  { src: "/gdpr-logo.png", alt: "GDPR" },
-  { src: "/hipaa-logo.png", alt: "HIPAA" },
-  { src: "/nist-logo.png", alt: "NIST" },
-  { src: "/pci-dss-logo.png", alt: "PCI DSS" },
-];
 
 export default function Hero() {
   const router = useRouter();
@@ -112,18 +104,16 @@ export default function Hero() {
         <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,0.92fr)_minmax(420px,1.08fr)]">
           <div className="relative z-10">
             <h1 className="max-w-[18ch] text-balance text-[clamp(2.2rem,4.1vw,4.2rem)] font-medium leading-[1.02] tracking-[-0.05em] text-white">
-              Operate trust continuously.
+              The operating system for risk management
               <br />
-              <span className="font-serif italic font-normal grad-text">Not</span> just at audit time.
+              <span className="font-serif italic font-normal grad-text">in the age of AI.</span>
             </h1>
 
             <p
               ref={subRef}
               className="mt-5 max-w-[56rem] text-[14px] leading-relaxed text-white/68 text-pretty md:text-[16px]"
             >
-              Ctrl Tower gives security and GRC operators one control plane for evidence
-              collection, framework mapping, drift detection, approval-bound remediation,
-              and auditor-ready exports.
+              Ctrl Tower governs your risks autonomously so your company stays ahead of evolving AI-era security threats.
             </p>
 
             <form
@@ -178,21 +168,6 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        <div className="mt-16 md:mt-20">
-          <p className="mb-5 text-eyebrow uppercase text-white/40">Supports core frameworks</p>
-          <motion.ul
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.5, duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-            className="flex flex-wrap items-center gap-x-8 gap-y-5 md:gap-x-12"
-          >
-            {trust.map((t) => (
-              <li key={t.alt} className="relative h-7 w-20 md:h-8 md:w-24">
-                <Image src={t.src} alt={t.alt} fill sizes="96px" className="object-contain object-left invert opacity-55 transition-opacity hover:opacity-90" unoptimized />
-              </li>
-            ))}
-          </motion.ul>
-        </div>
       </Container>
 
       <div className="pointer-events-none absolute bottom-6 left-1/2 -translate-x-1/2 text-eyebrow uppercase text-white/35">

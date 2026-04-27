@@ -1,0 +1,9 @@
+<svg width="254" height="254" viewBox="0 0 254 254" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="127" cy="127" r="127" fill="#4E7AFF"/>
+  <text x="127" y="118.0" text-anchor="middle" fill="white" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="42">PCI</text>
+  <text x="127" y="166.3" text-anchor="middle" fill="white" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="42">DSS</text>
+  <path d="M52 72 L52 52 L72 52" stroke="#F8F4F3" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M202 72 L202 52 L182 52" stroke="#F8F4F3" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52 182 L52 202 L72 202" stroke="#F8F4F3" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M202 182 L202 202 L182 202" stroke="#F8F4F3" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

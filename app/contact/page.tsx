@@ -35,7 +35,7 @@ export default function Contact() {
           </div>
 
           <form
-            action="https://formsubmit.co/contact@ctrltower.org"
+            action="https://formsubmit.co/support@ctrltower.org"
             method="POST"
             className="max-w-4xl mx-auto border border-white/[0.08] bg-white/[0.02] p-6 sm:p-8"
           >
@@ -103,7 +103,7 @@ export default function Contact() {
 
               <div className="md:col-span-2">
                 <label className="mb-2 block text-xs uppercase tracking-[0.18em] text-white/45">
-                  Frameworks
+                  Frameworks <span className="normal-case tracking-normal text-white/30">(optional)</span>
                 </label>
                 <input
                   type="text"
@@ -133,7 +133,7 @@ export default function Contact() {
             <div className="mt-6 flex flex-col items-start justify-between gap-4 border-t border-white/[0.08] pt-6 md:flex-row md:items-center">
               <p className="max-w-2xl text-sm leading-relaxed text-white/55">
                 Submit this form and the request will be forwarded to your inbox at
-                contact@ctrltower.org.
+                support@ctrltower.org.
               </p>
               <button
                 type="submit"
@@ -147,8 +147,8 @@ export default function Contact() {
           <div className="mt-12 text-center">
               <p className="text-white mb-4">
                 Or contact us directly at{" "}
-              <a href="mailto:contact@ctrltower.org" className="font-medium text-white hover:underline">
-                  contact@ctrltower.org
+              <a href="mailto:support@ctrltower.org" className="font-medium text-white hover:underline">
+                  support@ctrltower.org
                 </a>
               </p>
           </div>

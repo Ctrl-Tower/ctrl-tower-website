@@ -34,13 +34,13 @@ const cards = [
 
 export default function UseCases() {
   return (
-    <section id="use-cases" className="relative py-section">
+    <section id="use-cases" className="relative pt-12 pb-section">
       <Container>
         <div className="mb-14 max-w-3xl">
           <Eyebrow>Built for modern trust programs</Eyebrow>
           <h2 className="mt-5 text-display-lg text-balance">
-            One platform for the teams that own security posture, audit readiness, and{" "}
-            <span className="font-serif italic font-normal grad-text">operational trust.</span>
+            One platform for the teams that own risk management, audit readiness, and{" "}
+            <span className="font-serif italic font-normal grad-text">security posture.</span>
           </h2>
         </div>
 

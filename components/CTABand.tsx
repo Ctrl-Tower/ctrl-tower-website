@@ -39,8 +39,7 @@ export default function CTABand() {
               <span className="font-serif italic font-normal grad-text">live control plane.</span>
             </h2>
             <p className="mt-6 max-w-xl leading-relaxed text-white/65">
-              Book a product walkthrough focused on your frameworks, evidence sources, and
-              remediation workflow. Leave with a clearer operating model, not another checklist.
+              Book a walkthrough focused on your actual risks — how to identify them, govern them, and stay ahead of them. Leave with a clearer operating model, not another checklist.
             </p>
             <form
               onSubmit={handleLeadCapture}

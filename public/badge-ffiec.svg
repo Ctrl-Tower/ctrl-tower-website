@@ -1,0 +1,8 @@
+<svg width="254" height="254" viewBox="0 0 254 254" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="127" cy="127" r="127" fill="#4E7AFF"/>
+  <text x="127" y="141.4" text-anchor="middle" fill="white" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="40">FFIEC</text>
+  <path d="M52 75 Q127 45 202 75" stroke="#F8F4F3" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M46 68 Q127 32 208 68" stroke="#F8F4F3" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <path d="M52 179 Q127 209 202 179" stroke="#F8F4F3" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M46 186 Q127 222 208 186" stroke="#F8F4F3" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.5"/>
+</svg>

@@ -29,7 +29,7 @@ const config: Config = {
         eyebrow: ["0.68rem", { lineHeight: "1", letterSpacing: "0.22em", fontWeight: "500" }],
       },
       spacing: {
-        section: "clamp(6rem, 12vw, 10rem)",
+        section: "clamp(3rem, 5vw, 5rem)",
       },
       backgroundImage: {
         "grad-accent": "linear-gradient(135deg, #8EE3FF 0%, #4E7AFF 100%)",

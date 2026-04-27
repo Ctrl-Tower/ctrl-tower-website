@@ -112,7 +112,7 @@ export default function TermsOfService() {
               <span className="text-2xl font-bold text-blue-400 min-w-[2.5rem] flex-shrink-0 flex items-center justify-center">14.</span>
               <div>
                 <h2 className="text-2xl font-semibold mb-2">Contact</h2>
-                <p>You may contact us at: <a href="mailto:contact@ctrltower.org" className="text-blue-400 underline">contact@ctrltower.org</a></p>
+                <p>You may contact us at: <a href="mailto:support@ctrltower.org" className="text-blue-400 underline">support@ctrltower.org</a></p>
               </div>
             </li>
             <li className="flex items-start gap-4 mb-2">

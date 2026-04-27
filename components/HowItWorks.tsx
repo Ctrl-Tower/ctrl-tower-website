@@ -15,33 +15,27 @@ if (typeof window !== "undefined") gsap.registerPlugin(ScrollTrigger);
 const steps = [
   {
     n: "01",
-    title: "Connect systems and evidence",
-    body: "Ingest cloud posture, identity context, tickets, docs, policies, and screenshots into one operating layer.",
+    title: "Understand your company comprehensively",
+    body: "Connect systems, ingest internal knowledge, and continuously build a living model of your company's people, processes, and technology.",
     img: "/integrations.png",
   },
   {
     n: "02",
-    title: "Map controls across frameworks",
-    body: "Translate one implementation into the requirements that matter for SOC 2, ISO 27001, HIPAA, GDPR, NIST, and PCI DSS.",
+    title: "Identify risks that matter",
+    body: "Analyze how you operate, where you operate, and today's threat landscape to surface the risks most relevant to your business.",
     img: "/frameworks.png",
   },
   {
     n: "03",
-    title: "Detect drift and control gaps",
-    body: "Continuously surface what changed, what evidence is stale, and which controls are falling out of a defensible state.",
+    title: "Build effective controls",
+    body: "Design practical, achievable controls tailored to your business so risks are properly remediated.",
     img: "/gaps.png",
   },
   {
     n: "04",
-    title: "Review and approve remediation",
-    body: "Queue recommended actions with human approval gates so nothing mutates your stack without operator sign-off.",
+    title: "Detect and govern drifts",
+    body: "Integrate with your environment to detect drift, surface gaps, and keep controls active as systems and operations change, keeping you continuously ready for audits, customers, and regulations.",
     img: "/tasks.png",
-  },
-  {
-    n: "05",
-    title: "Export with lineage intact",
-    body: "Ship auditor-ready artifacts with source references, timestamps, and approval history already attached.",
-    img: "/compliancestatement.png",
   },
 ];
 
@@ -100,24 +94,20 @@ export default function HowItWorks() {
   }, [reduced]);
 
   return (
-    <section id="platform" ref={sectionRef} className="relative py-section">
+    <section id="platform" ref={sectionRef} className="relative pt-section pb-16">
       <Container>
-        <div className="mb-16 max-w-3xl md:mb-24">
+        <div className="mb-4 max-w-3xl md:mb-10">
           <Eyebrow>Platform workflow</Eyebrow>
-          <h2 className="mt-5 text-display-lg text-balance">
-            One platform that moves from live system evidence to{" "}
-            <span className="font-serif italic font-normal grad-text">audit-ready output.</span>
-          </h2>
         </div>
 
-        <div ref={stickyRef} className="hidden min-h-[78vh] grid-cols-12 items-start gap-10 pt-2 md:grid">
-          <div className="relative col-span-5 pl-6 pt-4">
+        <div ref={stickyRef} className="hidden min-h-[88vh] grid-cols-12 items-start gap-10 md:grid">
+          <div className="relative col-span-5 pl-6">
             <div className="absolute left-0 top-0 h-full w-px bg-white/[0.08]" />
             <span
               ref={railRef}
               className="absolute left-0 top-0 h-full w-px origin-top scale-y-0 bg-grad-accent"
             />
-            <div className="flex min-h-[56vh] max-h-[680px] flex-col justify-between gap-5">
+            <div className="flex flex-col justify-center gap-[clamp(2rem,5vh,4rem)]">
               {steps.map((s, i) => (
                 <div
                   key={s.n}
@@ -135,7 +125,7 @@ export default function HowItWorks() {
             </div>
           </div>
 
-          <div className="relative col-span-7 flex min-h-[56vh] max-h-[680px] items-center self-center">
+          <div className="relative col-span-7 flex min-h-[70vh] max-h-[780px] items-center self-center">
             <div className="relative w-full aspect-[3016/1644]">
             <div className="pointer-events-none absolute -inset-6 bg-grad-radial-accent opacity-18 blur-2xl" />
             {steps.map((s, i) => (

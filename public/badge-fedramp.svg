@@ -1,0 +1,8 @@
+<svg width="254" height="254" viewBox="0 0 254 254" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="127" cy="127" r="127" fill="#4E7AFF"/>
+  <text x="127" y="118.4" text-anchor="middle" fill="white" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="40">Fed</text>
+  <text x="127" y="164.4" text-anchor="middle" fill="white" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="40">RAMP</text>
+  <path d="M127 28 L130 42 L143 35 L133 46 L147 48 L133 52 L138 66 L127 57 L116 66 L121 52 L107 48 L121 46 L111 35 L124 42 Z" fill="#F8F4F3"/>
+  <circle cx="127" cy="213" r="12" fill="none" stroke="#F8F4F3" stroke-width="3"/>
+  <circle cx="127" cy="213" r="5" fill="#F8F4F3"/>
+</svg>

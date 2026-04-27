@@ -11,8 +11,7 @@ export default function Footer() {
               <span className="text-base font-medium tracking-tight">Ctrl Tower</span>
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/50">
-              AI-native trust management for continuous compliance, control visibility, and
-              audit-ready operations.
+              The operating system for risk management in the age of AI.
             </p>
           </div>
 
@@ -37,7 +36,7 @@ export default function Footer() {
           <div className="md:col-span-2">
             <h4 className="mb-4 text-eyebrow uppercase text-white/40">Connect</h4>
             <ul className="space-y-2.5 text-sm">
-              <li><a href="mailto:contact@ctrltower.org" className="text-white/70 transition hover:text-white">contact@ctrltower.org</a></li>
+              <li><a href="mailto:support@ctrltower.org" className="text-white/70 transition hover:text-white">support@ctrltower.org</a></li>
               <li>
                 <a href="https://www.linkedin.com/company/ctrl-tower" target="_blank" rel="noopener noreferrer" className="text-white/70 transition hover:text-white">LinkedIn</a>
               </li>
@@ -49,7 +48,6 @@ export default function Footer() {
         </div>
         <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-white/[0.06] pt-6 text-xs text-white/40 md:mt-16 md:flex-row">
           <div>© {new Date().getFullYear()} Ctrl Tower</div>
-          <div>Built for continuous trust operations.</div>
         </div>
       </Container>
     </footer>

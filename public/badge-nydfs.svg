@@ -1,0 +1,10 @@
+<svg width="254" height="254" viewBox="0 0 254 254" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="127" cy="127" r="127" fill="#4E7AFF"/>
+  <text x="127" y="140.0" text-anchor="middle" fill="white" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="36">NYDFS</text>
+  <polygon points="127,28 133,38 127,48 121,38" fill="#F8F4F3"/>
+  <polygon points="127,206 133,216 127,226 121,216" fill="#F8F4F3"/>
+  <polygon points="28,127 38,121 48,127 38,133" fill="#F8F4F3"/>
+  <polygon points="206,127 216,121 226,127 216,133" fill="#F8F4F3"/>
+  <polygon points="127,32 130,38 127,44 124,38" fill="#F8F4F3" opacity="0.4"/>
+  <polygon points="127,210 130,216 127,222 124,216" fill="#F8F4F3" opacity="0.4"/>
+</svg>
