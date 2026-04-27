@@ -9,6 +9,7 @@ import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
 import gsap from "gsap";
 import Container from "@/components/ui/Container";
+import dashboardImage from "@/dashboard.png";
 // import { usePrefersReducedMotion, isLowPowerDevice } from "@/lib/useReducedMotion";
 
 // const MonolithScene = dynamic(() => import("@/components/three/MonolithScene"), {
@@ -154,10 +155,8 @@ export default function Hero() {
             <div className="relative overflow-hidden border border-r-0 border-white/[0.08] bg-[#071018] shadow-[0_40px_120px_-20px_rgba(8,18,32,0.85),0_0_0_1px_rgba(255,255,255,0.04)_inset]">
               <div className="relative w-full">
                 <Image
-                  src="/dashboard.png"
+                  src={dashboardImage}
                   alt="Ctrl Tower platform view"
-                  width={0}
-                  height={0}
                   sizes="(min-width: 1280px) 75vw, (min-width: 1024px) 65vw, 100vw"
                   className="h-auto w-full"
                   unoptimized

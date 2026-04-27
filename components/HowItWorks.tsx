@@ -9,6 +9,10 @@ import Container from "@/components/ui/Container";
 import Eyebrow from "@/components/ui/Eyebrow";
 import { cn } from "@/lib/cn";
 import { usePrefersReducedMotion } from "@/lib/useReducedMotion";
+import integrationImage from "@/integration.png";
+import riskImage from "@/risk.png";
+import controlImage from "@/control.png";
+import dashboardImage from "@/dashboard.png";
 
 if (typeof window !== "undefined") gsap.registerPlugin(ScrollTrigger);
 
@@ -17,25 +21,25 @@ const steps = [
     n: "01",
     title: "Understand your company comprehensively",
     body: "Connect systems, ingest internal knowledge, and continuously build a living model of your company's people, processes, and technology.",
-    img: "/integrations.png",
+    img: integrationImage,
   },
   {
     n: "02",
     title: "Identify risks that matter",
     body: "Analyze how you operate, where you operate, and today's threat landscape to surface the risks most relevant to your business.",
-    img: "/frameworks.png",
+    img: riskImage,
   },
   {
     n: "03",
     title: "Build effective controls",
     body: "Design practical, achievable controls tailored to your business so risks are properly remediated.",
-    img: "/gaps.png",
+    img: controlImage,
   },
   {
     n: "04",
     title: "Detect and govern drifts",
     body: "Integrate with your environment to detect drift, surface gaps, and keep controls active as systems and operations change, keeping you continuously ready for audits, customers, and regulations.",
-    img: "/tasks.png",
+    img: dashboardImage,
   },
 ];
 
@@ -126,27 +130,26 @@ export default function HowItWorks() {
           </div>
 
           <div className="relative col-span-7 flex min-h-[70vh] max-h-[780px] items-center self-center">
-            <div className="relative w-full aspect-[3016/1644]">
-            <div className="pointer-events-none absolute -inset-6 bg-grad-radial-accent opacity-18 blur-2xl" />
-            {steps.map((s, i) => (
-              <div
-                key={s.n}
-                ref={(el) => {
-                  imageRefs.current[i] = el;
-                }}
-                className="absolute inset-0 overflow-hidden border border-white/10 bg-[#081019] shadow-glass"
-                style={{ opacity: i === 0 ? 1 : 0 }}
-              >
-                <Image
-                  src={s.img}
-                  alt={s.title}
-                  fill
-                  className="object-cover object-center"
-                  sizes="(min-width: 768px) 60vw, 100vw"
-                  unoptimized
-                />
-              </div>
-            ))}
+            <div className="relative grid w-full">
+              <div className="pointer-events-none absolute -inset-6 bg-grad-radial-accent opacity-18 blur-2xl" />
+              {steps.map((s, i) => (
+                <div
+                  key={s.n}
+                  ref={(el) => {
+                    imageRefs.current[i] = el;
+                  }}
+                  className="relative col-start-1 row-start-1 overflow-hidden border border-white/10 bg-[#081019] shadow-glass"
+                  style={{ opacity: i === 0 ? 1 : 0 }}
+                >
+                  <Image
+                    src={s.img}
+                    alt={s.title}
+                    sizes="(min-width: 768px) 60vw, 100vw"
+                    className="h-auto w-full"
+                    unoptimized
+                  />
+                </div>
+              ))}
             </div>
           </div>
         </div>
@@ -164,13 +167,12 @@ export default function HowItWorks() {
               <div className="text-eyebrow uppercase text-white/40">Step {s.n}</div>
               <h3 className="text-2xl font-medium tracking-tight">{s.title}</h3>
               <p className="leading-relaxed text-white/65">{s.body}</p>
-              <div className="relative mt-2 aspect-[4/3] overflow-hidden border border-white/10 bg-[#081019]">
+              <div className="mt-2 overflow-hidden border border-white/10 bg-[#081019]">
                 <Image
                   src={s.img}
                   alt={s.title}
-                  fill
                   sizes="100vw"
-                  className="object-fill"
+                  className="h-auto w-full"
                   unoptimized
                 />
               </div>
