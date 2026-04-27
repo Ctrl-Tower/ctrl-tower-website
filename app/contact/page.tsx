@@ -125,7 +125,7 @@ export default function Contact() {
                   onChange={(event) => setNotes(event.target.value)}
                   rows={5}
                   className="w-full border border-white/10 bg-transparent px-4 py-3 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
-                  placeholder="Tell us about your compliance goals, current stack, or timeline."
+                  placeholder="Tell us about your security goals."
                 />
               </div>
             </div>
