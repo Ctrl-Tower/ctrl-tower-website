@@ -88,7 +88,7 @@ export default function Monitoring() {
               <div className="relative p-2 sm:p-3">
                 <div className="relative aspect-[16/11] w-full overflow-hidden rounded-2xl bg-surface">
                   <Image
-                    src="/compliance-dashboard.png"
+                    src="/compliance-dashboard.webp"
                     alt="Compliance dashboard"
                     fill
                     sizes="(min-width:1024px) 60vw, 100vw"

@@ -9,10 +9,10 @@ import Container from "@/components/ui/Container";
 import Eyebrow from "@/components/ui/Eyebrow";
 import { cn } from "@/lib/cn";
 import { usePrefersReducedMotion } from "@/lib/useReducedMotion";
-import integrationImage from "@/integration.png";
-import riskImage from "@/risk.png";
-import controlImage from "@/control.png";
-import dashboardImage from "@/dashboard.png";
+import integrationImage from "@/integration.webp";
+import riskImage from "@/risk.webp";
+import controlImage from "@/control.webp";
+import dashboardImage from "@/dashboard.webp";
 
 if (typeof window !== "undefined") gsap.registerPlugin(ScrollTrigger);
 

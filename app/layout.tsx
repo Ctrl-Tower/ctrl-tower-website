@@ -11,16 +11,16 @@ export const metadata: Metadata = {
   title: siteTitle,
   description: siteDescription,
   icons: {
-    icon: "/ctrl-tower-logo-without-text.png",
-    shortcut: "/ctrl-tower-logo-without-text.png",
-    apple: "/ctrl-tower-logo-without-text.png",
+    icon: "/ctrl-tower-logo-without-text.webp",
+    shortcut: "/ctrl-tower-logo-without-text.webp",
+    apple: "/ctrl-tower-logo-without-text.webp",
   },
   openGraph: {
     title: siteTitle,
     description: siteDescription,
     images: [
       {
-        url: "/preview.png",
+        url: "/preview.webp",
         width: 2010,
         height: 1632,
         alt: siteTitle,
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: siteTitle,
     description: siteDescription,
-    images: ["/preview.png"],
+    images: ["/preview.webp"],
   },
 };
 

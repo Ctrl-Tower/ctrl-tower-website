@@ -9,19 +9,19 @@ const proofCards = [
   {
     title: "Live control mapping",
     body: "Map one control implementation across multiple frameworks and keep evidence lineage attached to every mapped requirement.",
-    image: "/control-mapping.png",
+    image: "/control-mapping.webp",
     alt: "Control mapping interface",
   },
   {
     title: "Structured questionnaire workflows",
     body: "Collect responses, review completeness, and keep answers linked to the supporting evidence instead of buried in email threads.",
-    image: "/questionnaire-complete.png",
+    image: "/questionnaire-complete.webp",
     alt: "Questionnaire workflow",
   },
   {
     title: "Evidence flows with context",
     body: "Show how controls, systems, and evidence artifacts connect so operators and auditors are looking at the same source chain.",
-    image: "/compliance-flow-uploaded-no-arrows-left20.png",
+    image: "/compliance-flow-uploaded-no-arrows-left20.webp",
     alt: "Evidence flow diagram",
   },
 ];

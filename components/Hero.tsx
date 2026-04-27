@@ -9,7 +9,7 @@ import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
 import gsap from "gsap";
 import Container from "@/components/ui/Container";
-import dashboardImage from "@/dashboard.png";
+import dashboardImage from "@/dashboard.webp";
 // import { usePrefersReducedMotion, isLowPowerDevice } from "@/lib/useReducedMotion";
 
 // const MonolithScene = dynamic(() => import("@/components/three/MonolithScene"), {
