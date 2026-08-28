@@ -61,11 +61,15 @@ const websiteJsonLd = {
 export default function Home() {
   return (
     <main className="relative min-h-screen bg-ink text-white">
+      {/* One tag per node: a top-level array is valid JSON-LD, but parsers that read
+          `data["@context"]` off the root throw on it. Objects keep every consumer happy. */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify([organizationJsonLd, websiteJsonLd]),
-        }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
       />
       <Navbar />
       <Hero />
