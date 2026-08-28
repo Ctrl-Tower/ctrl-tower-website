@@ -1,6 +1,6 @@
 "use client";
 
-import { createElement, useState } from "react";
+import { createElement, useEffect, useState } from "react";
 import Script from "next/script";
 import { useRouter } from "next/navigation";
 import Container from "@/components/ui/Container";
@@ -8,6 +8,22 @@ import Container from "@/components/ui/Container";
 export default function CTABand() {
   const router = useRouter();
   const [email, setEmail] = useState("");
+  const [webglReady, setWebglReady] = useState(false);
+
+  // model-viewer builds a shared THREE.WebGLRenderer the moment it upgrades. With no GL
+  // context that renderer is undefined and its ARRenderer throws on `.xr`, which surfaces
+  // as an unhandled runtime error rather than a missing model. Only mount it if GL works.
+  useEffect(() => {
+    try {
+      const canvas = document.createElement("canvas");
+      const gl = canvas.getContext("webgl2") || canvas.getContext("webgl");
+      setWebglReady(Boolean(gl));
+      // Chrome caps live contexts per page; hand this probe's back rather than waiting on GC.
+      gl?.getExtension("WEBGL_lose_context")?.loseContext();
+    } catch {
+      setWebglReady(false);
+    }
+  }, []);
 
   function handleLeadCapture(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -21,11 +37,13 @@ export default function CTABand() {
 
   return (
     <section className="relative overflow-hidden py-section">
-      <Script
-        type="module"
-        src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"
-        strategy="afterInteractive"
-      />
+      {webglReady && (
+        <Script
+          type="module"
+          src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"
+          strategy="afterInteractive"
+        />
+      )}
       <div className="absolute inset-0 -z-10">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_120%,rgba(142,227,255,0.22),transparent_55%),radial-gradient(ellipse_at_30%_-10%,rgba(78,122,255,0.16),transparent_55%)]" />
         <div className="noise-overlay" />
@@ -66,7 +84,7 @@ export default function CTABand() {
           <div className="relative mx-auto h-[320px] w-full max-w-[300px] lg:h-[420px] lg:max-w-[360px]">
             <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_55%,rgba(142,227,255,0.12),transparent_60%)] blur-3xl" />
             <div className="absolute inset-0 opacity-70" aria-hidden>
-              {createElement("model-viewer", {
+              {webglReady && createElement("model-viewer", {
                 src: "/meshy/ctrl-tower-textured.glb",
                 alt: "Ctrl Tower 3D model",
                 ar: false,
