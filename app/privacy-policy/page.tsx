@@ -1,9 +1,18 @@
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import { absoluteUrl, siteName } from '@/lib/site';
 
 export const metadata = {
-  title: 'Privacy Policy - Ctrl Tower',
-  description: 'Privacy Policy for Ctrl Tower website and platform.'
+  title: 'Privacy Policy',
+  description: 'Privacy Policy for the Ctrl Tower website and platform.',
+  alternates: {
+    canonical: '/privacy-policy',
+  },
+  openGraph: {
+    title: `Privacy Policy | ${siteName}`,
+    description: 'Privacy Policy for the Ctrl Tower website and platform.',
+    url: absoluteUrl('/privacy-policy'),
+  },
 };
 
 export default function PrivacyPolicy() {

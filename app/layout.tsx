@@ -1,28 +1,61 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import LenisProvider from "@/components/LenisProvider";
-
-const siteTitle = "Ctrl Tower | The operating system for AI-era risk management";
-const siteDescription =
-  "One platform for SOC 2, ISO 27001, GDPR, HIPAA, NIST, PCI DSS — evidence, controls, and continuous monitoring.";
+import { absoluteUrl, previewImage, siteDescription, siteName, siteTitle, siteUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ctrltower.org"),
-  title: siteTitle,
+  metadataBase: new URL(siteUrl),
+  applicationName: siteName,
+  title: {
+    default: siteTitle,
+    template: `%s | ${siteName}`,
+  },
   description: siteDescription,
+  keywords: [
+    "AI risk management",
+    "GRC automation",
+    "SOC 2 compliance",
+    "ISO 27001 compliance",
+    "continuous compliance",
+    "control monitoring",
+    "audit readiness",
+    "risk management platform",
+  ],
+  authors: [{ name: siteName, url: siteUrl }],
+  creator: siteName,
+  publisher: siteName,
+  category: "Governance, risk, and compliance software",
+  alternates: {
+    canonical: "/",
+  },
   icons: {
     icon: "/ctrl-tower-logo-without-text.webp",
     shortcut: "/ctrl-tower-logo-without-text.webp",
     apple: "/ctrl-tower-logo-without-text.webp",
   },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
     title: siteTitle,
     description: siteDescription,
+    url: absoluteUrl("/"),
+    siteName,
+    locale: "en_US",
+    type: "website",
     images: [
       {
-        url: "/preview.webp",
-        width: 2010,
-        height: 1632,
+        url: absoluteUrl(previewImage),
+        width: 2988,
+        height: 1712,
         alt: siteTitle,
       },
     ],
@@ -31,7 +64,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: siteTitle,
     description: siteDescription,
-    images: ["/preview.webp"],
+    images: [absoluteUrl(previewImage)],
   },
 };
 

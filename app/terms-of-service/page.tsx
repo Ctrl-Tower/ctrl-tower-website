@@ -1,9 +1,18 @@
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import { absoluteUrl, siteName } from '@/lib/site';
 
 export const metadata = {
-  title: 'Terms of Service - Ctrl Tower',
-  description: 'Terms of Service for Ctrl Tower website and platform.'
+  title: 'Terms of Service',
+  description: 'Terms of Service for the Ctrl Tower website and platform.',
+  alternates: {
+    canonical: '/terms-of-service',
+  },
+  openGraph: {
+    title: `Terms of Service | ${siteName}`,
+    description: 'Terms of Service for the Ctrl Tower website and platform.',
+    url: absoluteUrl('/terms-of-service'),
+  },
 };
 
 export default function TermsOfService() {
