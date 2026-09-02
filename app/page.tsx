@@ -41,7 +41,6 @@ const organizationJsonLd = {
   email: "support@ctrltower.org",
   sameAs: [
     "https://www.linkedin.com/company/ctrl-tower",
-    "https://linktr.ee/ctrltower",
   ],
 };
 

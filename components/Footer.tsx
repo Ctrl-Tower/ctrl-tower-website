@@ -38,9 +38,6 @@ export default function Footer() {
               <li>
                 <a href="https://www.linkedin.com/company/ctrl-tower" target="_blank" rel="noopener noreferrer" className="text-white/70 transition hover:text-white">LinkedIn</a>
               </li>
-              <li>
-                <a href="https://linktr.ee/ctrltower" target="_blank" rel="noopener noreferrer" className="text-white/70 transition hover:text-white">Linktree</a>
-              </li>
             </ul>
           </div>
         </div>
