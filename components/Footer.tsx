@@ -11,19 +11,20 @@ export default function Footer() {
               <span className="text-base font-medium tracking-tight">Ctrl Tower</span>
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/50">
-              The operating system for risk management in the age of AI.
+              Lose the anxiety over AI agents.
             </p>
           </div>
 
-          <div className="md:col-span-3">
+          {/* <div className="md:col-span-3">
             <h4 className="mb-4 text-eyebrow uppercase text-white/40">Product</h4>
             <ul className="space-y-2.5 text-sm">
               <li><a href="/#platform" className="text-white/70 transition hover:text-white">Platform</a></li>
               <li><a href="/#frameworks" className="text-white/70 transition hover:text-white">Frameworks</a></li>
             </ul>
-          </div>
+          </div> */}
 
-          <div className="md:col-span-2">
+          <div className="col-span-2 flex gap-16 md:col-span-7 md:justify-end">
+          <div>
             <h4 className="mb-4 text-eyebrow uppercase text-white/40">Legal</h4>
             <ul className="space-y-2.5 text-sm">
               <li><a href="/terms-of-service" className="text-white/70 transition hover:text-white">Terms</a></li>
@@ -31,7 +32,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          <div className="md:col-span-2">
+          <div>
             <h4 className="mb-4 text-eyebrow uppercase text-white/40">Connect</h4>
             <ul className="space-y-2.5 text-sm">
               <li><a href="mailto:support@ctrltower.org" className="text-white/70 transition hover:text-white">support@ctrltower.org</a></li>
@@ -39,6 +40,7 @@ export default function Footer() {
                 <a href="https://www.linkedin.com/company/ctrl-tower" target="_blank" rel="noopener noreferrer" className="text-white/70 transition hover:text-white">LinkedIn</a>
               </li>
             </ul>
+          </div>
           </div>
         </div>
         <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-white/[0.06] pt-6 text-xs text-white/40 md:mt-16 md:flex-row">

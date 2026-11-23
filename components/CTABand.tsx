@@ -7,7 +7,7 @@ import Container from "@/components/ui/Container";
 
 export default function CTABand() {
   const router = useRouter();
-  const [email, setEmail] = useState("");
+  const [message, setMessage] = useState("");
   const [webglReady, setWebglReady] = useState(false);
 
   // model-viewer builds a shared THREE.WebGLRenderer the moment it upgrades. With no GL
@@ -27,12 +27,12 @@ export default function CTABand() {
 
   function handleLeadCapture(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const value = email.trim();
+    const value = message.trim();
     if (!value) {
       router.push("/contact");
       return;
     }
-    router.push(`/contact?email=${encodeURIComponent(value)}`);
+    router.push(`/contact?notes=${encodeURIComponent(value)}`);
   }
 
   return (
@@ -52,31 +52,29 @@ export default function CTABand() {
       <Container>
         <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(260px,0.7fr)] lg:gap-16">
           <div className="max-w-[42rem]">
-            <h2 className="max-w-[16ch] text-display-xl text-balance">
-              Run your next trust program from a{" "}
-              <span className="font-serif italic font-normal grad-text">live control plane.</span>
+            <h2 className="max-w-[16ch] text-display-xl !text-[clamp(2.2rem,4.1vw,4.2rem)] text-balance">
+              &ldquo;I&rsquo;d say yes to more AI agents if I knew{" "}
+              <span className="font-serif italic font-normal grad-text">______.</span>&rdquo;
             </h2>
             <p className="mt-6 max-w-xl leading-relaxed text-white/65">
-              Book a walkthrough focused on your actual risks — how to identify them, govern them, and stay ahead of them. Leave with a clearer operating model, not another checklist.
+              Finish the sentence. We read every answer.
             </p>
             <form
               onSubmit={handleLeadCapture}
-              className="mt-10 flex w-full max-w-[38rem] flex-col gap-3 sm:flex-row"
+              className="mt-10 flex w-full max-w-[38rem] flex-col gap-3 sm:flex-row sm:items-end"
             >
-              <input
-                type="email"
-                inputMode="email"
-                autoComplete="email"
-                placeholder="Work email"
-                value={email}
-                onChange={(event) => setEmail(event.target.value)}
-                className="h-14 min-h-[56px] flex-1 appearance-none border border-white/10 bg-white/[0.02] px-4 text-[14px] text-white outline-none transition-colors placeholder:text-white/34 focus:border-white/25"
+              <textarea
+                placeholder="I'd say yes if I knew..."
+                rows={1}
+                value={message}
+                onChange={(event) => setMessage(event.target.value)}
+                className="h-14 min-h-[56px] w-full flex-1 resize-none appearance-none border border-white/10 bg-white/[0.02] px-4 py-4 leading-6 text-[14px] text-white outline-none transition-colors placeholder:text-white/34 focus:border-white/25"
               />
               <button
                 type="submit"
-                className="inline-flex h-14 items-center justify-center border border-white bg-white px-5 text-[14px] font-medium text-ink transition-all hover:border-accent1 hover:bg-accent1"
+                className="inline-flex h-14 shrink-0 items-center justify-center border border-white bg-white px-5 text-[14px] font-medium text-ink transition-all hover:border-accent1 hover:bg-accent1"
               >
-                Get started
+                Tell us
               </button>
             </form>
           </div>

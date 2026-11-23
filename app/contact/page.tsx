@@ -17,6 +17,7 @@ export default function Contact() {
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     setEmail(params.get("email") ?? "");
+    setNotes(params.get("notes") ?? "");
   }, []);
 
   async function handleDemoRequest(event: React.FormEvent<HTMLFormElement>) {
@@ -39,7 +40,7 @@ export default function Contact() {
           company,
           team_size: teamSize,
           website,
-          frameworks,
+          agent_locations: frameworks,
           notes,
         }),
       });
@@ -70,8 +71,7 @@ export default function Contact() {
               Request a demo
             </h1>
             <p className="text-xl sm:text-2xl text-white max-w-3xl mx-auto leading-relaxed">
-              Tell us about your company and what you need. We&apos;ll route the request to
-              your inbox workflow instead of sending people into a scheduling widget.
+              Tell us about your company and what keeps you up at night about agents.
             </p>
           </div>
 
@@ -81,12 +81,13 @@ export default function Contact() {
           >
             <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
               <div className="md:col-span-2">
-                <label className="mb-2 block text-xs uppercase tracking-[0.18em] text-white/45">
+                <label className="mb-2 block text-[15px] text-white/45">
                   Work email
                 </label>
                 <input
                   type="email"
                   name="email"
+                  required
                   value={email}
                   onChange={(event) => setEmail(event.target.value)}
                   className="h-14 min-h-[56px] w-full appearance-none border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
@@ -95,12 +96,13 @@ export default function Contact() {
               </div>
 
               <div>
-                <label className="mb-2 block text-xs uppercase tracking-[0.18em] text-white/45">
+                <label className="mb-2 block text-[15px] text-white/45">
                   Company
                 </label>
                 <input
                   type="text"
                   name="company"
+                  required
                   value={company}
                   onChange={(event) => setCompany(event.target.value)}
                   className="h-14 min-h-[56px] w-full appearance-none border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
@@ -109,11 +111,12 @@ export default function Contact() {
               </div>
 
               <div>
-                <label className="mb-2 block text-xs uppercase tracking-[0.18em] text-white/45">
+                <label className="mb-2 block text-[15px] text-white/45">
                   Team size
                 </label>
                 <select
                   name="team_size"
+                  required
                   value={teamSize}
                   onChange={(event) => setTeamSize(event.target.value)}
                   className="h-14 min-h-[56px] w-full appearance-none border border-white/10 bg-ink px-4 text-white outline-none transition-colors focus:border-white/25"
@@ -128,12 +131,13 @@ export default function Contact() {
               </div>
 
               <div className="md:col-span-2">
-                <label className="mb-2 block text-xs uppercase tracking-[0.18em] text-white/45">
+                <label className="mb-2 block text-[15px] text-white/45">
                   Website
                 </label>
                 <input
                   type="text"
                   name="website"
+                  required
                   value={website}
                   onChange={(event) => setWebsite(event.target.value)}
                   className="h-14 min-h-[56px] w-full appearance-none border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
@@ -142,8 +146,8 @@ export default function Contact() {
               </div>
 
               <div className="md:col-span-2">
-                <label className="mb-2 block text-xs uppercase tracking-[0.18em] text-white/45">
-                  Frameworks <span className="normal-case tracking-normal text-white/30">(optional)</span>
+                <label className="mb-2 block text-[15px] text-white/45">
+                  Where do you suspect agents live in your environment? <span className="normal-case tracking-normal text-white/30">(optional)</span>
                 </label>
                 <input
                   type="text"
@@ -151,21 +155,22 @@ export default function Contact() {
                   value={frameworks}
                   onChange={(event) => setFrameworks(event.target.value)}
                   className="h-14 min-h-[56px] w-full appearance-none border border-white/10 bg-transparent px-4 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
-                  placeholder="SOC 2, ISO 27001, HIPAA, GDPR, PCI DSS..."
+                  placeholder="Personal devices, unapproved LLMs, MCP servers..."
                 />
               </div>
 
               <div className="md:col-span-2">
-                <label className="mb-2 block text-xs uppercase tracking-[0.18em] text-white/45">
-                  What are you trying to solve?
+                <label className="mb-2 block text-[15px] text-white/45">
+                  What is your biggest worry about AI and agentic activity in your environment?
                 </label>
                 <textarea
                   name="notes"
+                  required
                   value={notes}
                   onChange={(event) => setNotes(event.target.value)}
                   rows={5}
+                  placeholder="I'm worried my agent will..."
                   className="w-full border border-white/10 bg-transparent px-4 py-3 text-white outline-none transition-colors placeholder:text-white/28 focus:border-white/25"
-                  placeholder="Tell us about your security goals."
                 />
               </div>
             </div>

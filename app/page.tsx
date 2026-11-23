@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import HowItWorks from "@/components/HowItWorks";
-import Frameworks from "@/components/Frameworks";
+// import Frameworks from "@/components/Frameworks";
 import CTABand from "@/components/CTABand";
 import Footer from "@/components/Footer";
 import { absoluteUrl, previewImage, siteDescription, siteName, siteTitle } from "@/lib/site";
@@ -73,7 +73,7 @@ export default function Home() {
       <Navbar />
       <Hero />
       <HowItWorks />
-      <Frameworks />
+      {/* <Frameworks /> */}
       <CTABand />
       <Footer />
     </main>

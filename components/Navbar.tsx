@@ -8,9 +8,9 @@ import { Menu, X } from "lucide-react";
 import Button from "@/components/ui/Button";
 import { cn } from "@/lib/cn";
 
-const links = [
-  { label: "Platform", href: "/#platform" },
-  { label: "Frameworks", href: "/#frameworks" },
+const links: { label: string; href: string }[] = [
+  // { label: "Platform", href: "/#platform" },
+  // { label: "Frameworks", href: "/#frameworks" },
 ];
 
 export default function Navbar() {

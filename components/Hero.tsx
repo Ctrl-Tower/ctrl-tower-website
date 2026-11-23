@@ -105,22 +105,20 @@ export default function Hero() {
         <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,0.92fr)_minmax(420px,1.08fr)]">
           <div className="relative z-10">
             <h1 className="max-w-[18ch] text-balance text-[clamp(2.2rem,4.1vw,4.2rem)] font-medium leading-[1.02] tracking-[-0.05em] text-white">
-              The operating system for risk management
-              <br />
-              <span className="font-serif italic font-normal grad-text">in the age of AI.</span>
+              <span className="font-serif italic font-normal grad-text text-[calc(1em_+_2pt)]">Lose the anxiety</span> over AI agents.
             </h1>
 
             <p
               ref={subRef}
               className="mt-5 max-w-[56rem] text-[14px] leading-relaxed text-white/68 text-pretty md:text-[16px]"
             >
-              Ctrl Tower governs your risks autonomously so your company stays ahead of evolving AI-era security threats.
+              Ctrl Tower monitors every action your agents take, checks it against your policies, and blocks anything risky in real time.
             </p>
 
             <form
               ref={ctaRef}
               onSubmit={handleLeadCapture}
-              className="mt-7 flex w-full max-w-[38rem] flex-col gap-3 sm:flex-row"
+              className="mt-16 flex w-full max-w-[38rem] flex-col gap-3 sm:flex-row"
             >
               <input
                 type="email"
@@ -129,7 +127,7 @@ export default function Hero() {
                 placeholder="Work email"
                 value={email}
                 onChange={(event) => setEmail(event.target.value)}
-                className="h-14 min-h-[56px] flex-1 appearance-none border border-white/10 bg-white/[0.02] px-4 text-[14px] text-white outline-none transition-colors placeholder:text-white/34 focus:border-white/25"
+                className="h-14 min-h-[56px] flex-1 appearance-none border border-white/10 bg-white/[0.02] px-4 text-[14px] text-white outline-none transition-colors placeholder:text-white/50 focus:border-white/25 md:text-[16px]"
               />
               <button
                 type="submit"
@@ -138,8 +136,8 @@ export default function Hero() {
                 Get started
               </button>
             </form>
-            <p className="mt-6 max-w-[48rem] text-[10px] uppercase tracking-[0.2em] text-white/40">
-              Enter your work email to continue and share more about your company.
+            <p className="mt-3 max-w-[48rem] text-[14px] leading-relaxed text-white/50 md:text-[16px]">
+              Get in touch with us to see how we can help.
             </p>
           </div>
 

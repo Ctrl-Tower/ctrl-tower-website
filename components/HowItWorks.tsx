@@ -9,37 +9,37 @@ import Container from "@/components/ui/Container";
 import Eyebrow from "@/components/ui/Eyebrow";
 import { cn } from "@/lib/cn";
 import { usePrefersReducedMotion } from "@/lib/useReducedMotion";
-import integrationImage from "@/integration.webp";
-import riskImage from "@/risk.webp";
-import controlImage from "@/control.webp";
-import dashboardImage from "@/dashboard.webp";
+import agentRegistryImage from "@/agent-registry.webp";
+import agentActionsImage from "@/agent-actions.webp";
+import enforcementImage from "@/enforcement.webp";
+import auditLogImage from "@/audit-log.webp";
 
 if (typeof window !== "undefined") gsap.registerPlugin(ScrollTrigger);
 
 const steps = [
   {
     n: "01",
-    title: "Understand your company comprehensively",
-    body: "Connect systems, ingest internal knowledge, and continuously build a living model of your company's people, processes, and technology.",
-    img: integrationImage,
+    title: "Discover",
+    body: "Ctrl Tower continuously finds and tracks every agent and its actions across your environment, including the ones nobody is managing.",
+    img: agentRegistryImage,
   },
   {
     n: "02",
-    title: "Identify risks that matter",
-    body: "Analyze how you operate, where you operate, and today's threat landscape to surface the risks most relevant to your business.",
-    img: riskImage,
+    title: "Monitor",
+    body: "Every action is checked as it happens against your own controls and policies.",
+    img: agentActionsImage,
   },
   {
     n: "03",
-    title: "Build effective controls",
-    body: "Design practical, achievable controls tailored to your business so risks are properly remediated.",
-    img: controlImage,
+    title: "Enforce",
+    body: "Risky actions get blocked immediately.",
+    img: enforcementImage,
   },
   {
     n: "04",
-    title: "Detect and govern drifts",
-    body: "Integrate with your environment to detect drift, surface gaps, and keep controls active as systems and operations change, keeping you continuously ready for audits, customers, and regulations.",
-    img: dashboardImage,
+    title: "Prove",
+    body: "Every decision is logged automatically, so when regulators ask for proof, you're ready.",
+    img: auditLogImage,
   },
 ];
 
