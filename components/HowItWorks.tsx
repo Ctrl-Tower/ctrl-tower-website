@@ -61,7 +61,7 @@ export default function HowItWorks() {
 
       const st = ScrollTrigger.create({
         trigger: stickyRef.current!,
-        start: "top top+=112",
+        start: "top top",
         end: () => `+=${window.innerHeight * (total - 1) * 1.05}`,
         pin: stickyRef.current!,
         scrub: 0.6,
@@ -104,7 +104,7 @@ export default function HowItWorks() {
           <Eyebrow>Platform workflow</Eyebrow>
         </div>
 
-        <div ref={stickyRef} className="hidden min-h-[88vh] grid-cols-12 items-center gap-10 md:grid">
+        <div ref={stickyRef} className="hidden h-screen grid-cols-12 items-center gap-10 pt-[72px] md:grid">
           <div className="relative col-span-5 pl-6">
             <div className="absolute left-0 top-0 h-full w-px bg-white/[0.08]" />
             <span
